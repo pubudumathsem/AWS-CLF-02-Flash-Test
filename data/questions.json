@@ -1,0 +1,5387 @@
+[
+  {
+    "id": "CLF-001",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What is a key benefit of replacing upfront hardware purchases with AWS usage?",
+    "options": [
+      "Trade capital expense for variable expense",
+      "Guarantee zero monthly charges",
+      "Eliminate all IT staff",
+      "Make every workload free"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pay-as-you-go reduces upfront capital commitments."
+  },
+  {
+    "id": "CLF-002",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "Which cloud benefit allows capacity to expand when demand increases?",
+    "options": [
+      "Elasticity",
+      "Data residency",
+      "Manual procurement",
+      "Fixed capacity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Elastic resources can grow or shrink with demand."
+  },
+  {
+    "id": "CLF-003",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "What does high availability primarily aim to achieve?",
+    "options": [
+      "Keep services accessible despite component failures",
+      "Make all data public",
+      "Remove authentication",
+      "Guarantee no software bugs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Redundancy and fault isolation improve service continuity."
+  },
+  {
+    "id": "CLF-004",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "Which AWS design principle reduces the impact of one component failing?",
+    "options": [
+      "Design for failure",
+      "Use one server for everything",
+      "Disable monitoring",
+      "Store backups on the same disk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Designing for failure uses redundancy and recovery paths."
+  },
+  {
+    "id": "CLF-005",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "What does the AWS Well-Architected Framework help teams evaluate?",
+    "options": [
+      "Cloud architecture against best practices",
+      "Employee payroll",
+      "Domain name ownership",
+      "Software license resale"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The framework provides architectural guidance across six pillars."
+  },
+  {
+    "id": "CLF-006",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "Which Well-Architected pillar focuses on recovering from failures?",
+    "options": [
+      "Reliability",
+      "Sustainability only",
+      "Cost Optimization only",
+      "Operational Excellence only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Reliability includes recovery and meeting availability requirements."
+  },
+  {
+    "id": "CLF-007",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "Which pillar emphasizes protecting information and systems?",
+    "options": [
+      "Security",
+      "Performance Efficiency",
+      "Cost Optimization",
+      "Sustainability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Security addresses data protection, access, and incident response."
+  },
+  {
+    "id": "CLF-008",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "Which pillar concerns running and monitoring workloads effectively?",
+    "options": [
+      "Operational Excellence",
+      "Reliability",
+      "Sustainability",
+      "Cost Optimization"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Operational Excellence supports operations, learning, and improvement."
+  },
+  {
+    "id": "CLF-009",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "Which pillar seeks efficient use of computing resources?",
+    "options": [
+      "Performance Efficiency",
+      "Security",
+      "Reliability",
+      "Operational Excellence"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Performance Efficiency aligns resources with changing requirements."
+  },
+  {
+    "id": "CLF-010",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "Which pillar targets avoiding unnecessary cloud spending?",
+    "options": [
+      "Cost Optimization",
+      "Security",
+      "Reliability",
+      "Operational Excellence"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cost Optimization seeks business value at the lowest appropriate cost."
+  },
+  {
+    "id": "CLF-011",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "Which pillar considers reducing environmental impact?",
+    "options": [
+      "Sustainability",
+      "Security",
+      "Reliability",
+      "Operational Excellence"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sustainability focuses on resource efficiency and environmental impact."
+  },
+  {
+    "id": "CLF-012",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "What is an advantage of deploying to multiple AWS Availability Zones?",
+    "options": [
+      "Improved resilience to a single-zone outage",
+      "Guaranteed free data transfer",
+      "No need for backups",
+      "Automatic global data residency"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Separate zones reduce correlated infrastructure failures."
+  },
+  {
+    "id": "CLF-013",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What does economies of scale mean in cloud economics?",
+    "options": [
+      "Large-scale operations can lower unit costs",
+      "Every account has identical bills",
+      "More servers always cost more per unit",
+      "Cloud services cannot be discounted"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Providers spread fixed costs across large-scale operations."
+  },
+  {
+    "id": "CLF-014",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "What is agility in cloud computing?",
+    "options": [
+      "Provision resources quickly to test ideas",
+      "Wait months for hardware orders",
+      "Use only one operating system",
+      "Never change architecture"
+    ],
+    "correctAnswer": 0,
+    "explanation": "On-demand resources enable rapid experimentation."
+  },
+  {
+    "id": "CLF-015",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "What is a benefit of managed AWS services?",
+    "options": [
+      "AWS handles specified operational tasks",
+      "Customers lose all data ownership",
+      "All services become free",
+      "Security responsibility disappears"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Managed services offload selected maintenance and operations."
+  },
+  {
+    "id": "CLF-016",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What does horizontal scaling mean?",
+    "options": [
+      "Add more instances to share load",
+      "Increase one instance's memory only",
+      "Move to a different country",
+      "Reduce storage durability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Horizontal scaling adds parallel capacity."
+  },
+  {
+    "id": "CLF-017",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "What does vertical scaling mean?",
+    "options": [
+      "Increase resources of an existing instance",
+      "Add another region",
+      "Create more accounts",
+      "Use more DNS records"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vertical scaling enlarges a single machine's capacity."
+  },
+  {
+    "id": "CLF-018",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "What does fault tolerance describe?",
+    "options": [
+      "Continuing operation despite component failures",
+      "Preventing all user mistakes",
+      "Never paying for idle capacity",
+      "Avoiding all monitoring"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Fault-tolerant systems can continue when components fail."
+  },
+  {
+    "id": "CLF-019",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What does disaster recovery planning focus on?",
+    "options": [
+      "Restoring operations after disruptive events",
+      "Replacing all passwords daily",
+      "Avoiding cloud billing",
+      "Removing application logs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Recovery strategies target service restoration and data recovery."
+  },
+  {
+    "id": "CLF-020",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "What is a common cloud migration motivation?",
+    "options": [
+      "Reduce time needed to provision infrastructure",
+      "Guarantee every application runs unchanged",
+      "Eliminate network latency",
+      "Avoid all compliance requirements"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cloud provisioning can speed infrastructure delivery."
+  },
+  {
+    "id": "CLF-021",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "What is rehosting in a migration strategy?",
+    "options": [
+      "Move an application with minimal changes",
+      "Rewrite every feature from scratch",
+      "Retire the application",
+      "Replace the application with SaaS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rehosting is often called lift and shift."
+  },
+  {
+    "id": "CLF-022",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What does refactoring a workload during migration imply?",
+    "options": [
+      "Modify its architecture to better use cloud capabilities",
+      "Only change its billing contact",
+      "Keep every component unchanged",
+      "Delete its data"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Refactoring changes architecture or code to exploit cloud features."
+  },
+  {
+    "id": "CLF-023",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "question": "What is an example of operational elasticity?",
+    "options": [
+      "Automatically add web servers during traffic spikes",
+      "Buy a fixed server for ten years",
+      "Turn off all metrics",
+      "Use a single unreplicated database"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Scaling with demand illustrates elasticity."
+  },
+  {
+    "id": "CLF-024",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "question": "Which approach helps avoid single points of failure?",
+    "options": [
+      "Deploy redundant components",
+      "Use one Availability Zone only",
+      "Store credentials in code",
+      "Disable health checks"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Redundancy prevents one failed component from stopping everything."
+  },
+  {
+    "id": "CLF-025",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "question": "What is a primary benefit of infrastructure as code?",
+    "options": [
+      "Repeatable and versionable provisioning",
+      "No need to review changes",
+      "Unlimited free infrastructure",
+      "Automatic compliance in all cases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Infrastructure as code expresses environments as repeatable definitions."
+  },
+  {
+    "id": "CLF-026",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Under the shared responsibility model who secures AWS data center facilities?",
+    "options": [
+      "AWS",
+      "Customer application developers",
+      "Customer end users",
+      "Third-party auditors only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "AWS is responsible for security of the cloud infrastructure."
+  },
+  {
+    "id": "CLF-027",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "Who is responsible for classifying customer data in AWS?",
+    "options": [
+      "The customer",
+      "AWS alone",
+      "The internet provider",
+      "The domain registrar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Customers control their data classification and usage."
+  },
+  {
+    "id": "CLF-028",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Who patches the guest operating system on a typical EC2 instance?",
+    "options": [
+      "The customer",
+      "AWS Support by default",
+      "Amazon Route 53",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EC2 customers manage their guest operating systems."
+  },
+  {
+    "id": "CLF-029",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Who manages underlying hardware for Amazon RDS?",
+    "options": [
+      "AWS",
+      "The customer",
+      "The application user",
+      "The certificate authority"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RDS is managed and AWS operates its underlying infrastructure."
+  },
+  {
+    "id": "CLF-030",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "What does IAM primarily manage?",
+    "options": [
+      "AWS identities and permissions",
+      "Global DNS records",
+      "Physical network cables",
+      "Storage object replication"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IAM controls authentication and authorization for AWS resources."
+  },
+  {
+    "id": "CLF-031",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "What is the recommended practice for the AWS root user?",
+    "options": [
+      "Enable MFA and avoid routine use",
+      "Share its password with all developers",
+      "Create access keys for daily scripts",
+      "Disable all account monitoring"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Protect the root user and use delegated identities for normal tasks."
+  },
+  {
+    "id": "CLF-032",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "What does least privilege mean?",
+    "options": [
+      "Grant only permissions required for tasks",
+      "Give all users administrator access",
+      "Disable authorization checks",
+      "Share one account across teams"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Least privilege reduces unnecessary access."
+  },
+  {
+    "id": "CLF-033",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "What does MFA add to authentication?",
+    "options": [
+      "An additional verification factor",
+      "A public S3 bucket",
+      "Automatic database backups",
+      "Unlimited API requests"
+    ],
+    "correctAnswer": 0,
+    "explanation": "MFA requires more than a password alone."
+  },
+  {
+    "id": "CLF-034",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Which service provides temporary AWS security credentials?",
+    "options": [
+      "AWS Security Token Service",
+      "Amazon CloudFront",
+      "Amazon Athena",
+      "AWS Pricing Calculator"
+    ],
+    "correctAnswer": 0,
+    "explanation": "STS issues temporary credentials for assumed roles and other flows."
+  },
+  {
+    "id": "CLF-035",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Which service centrally manages workforce access to multiple AWS accounts?",
+    "options": [
+      "AWS IAM Identity Center",
+      "Amazon S3",
+      "Amazon Route 53",
+      "Amazon EC2 Auto Scaling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IAM Identity Center provides workforce access and account assignments."
+  },
+  {
+    "id": "CLF-036",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "What is the purpose of an IAM role?",
+    "options": [
+      "Provide assumable permissions without long-term user keys",
+      "Host a relational database",
+      "Route DNS requests",
+      "Encrypt every object automatically"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roles grant permissions to trusted principals using temporary credentials."
+  },
+  {
+    "id": "CLF-037",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Which service records AWS account API activity?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon CloudFront",
+      "AWS Snowball",
+      "Amazon EFS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudTrail records supported account and API events."
+  },
+  {
+    "id": "CLF-038",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Which service tracks resource configuration and compliance changes?",
+    "options": [
+      "AWS Config",
+      "Amazon SQS",
+      "Amazon Polly",
+      "AWS Direct Connect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Config records supported resource configurations and evaluates rules."
+  },
+  {
+    "id": "CLF-039",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "Which service detects suspicious account and workload activity?",
+    "options": [
+      "Amazon GuardDuty",
+      "Amazon Route 53",
+      "AWS Budgets",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "GuardDuty analyzes signals to identify potential threats."
+  },
+  {
+    "id": "CLF-040",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Which service aggregates security findings from supported AWS services?",
+    "options": [
+      "AWS Security Hub",
+      "Amazon SES",
+      "AWS CloudFormation",
+      "Amazon ElastiCache"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Security Hub centralizes and prioritizes security findings."
+  },
+  {
+    "id": "CLF-041",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Which service scans EC2 workloads and container images for software vulnerabilities?",
+    "options": [
+      "Amazon Inspector",
+      "Amazon Rekognition",
+      "Amazon Kinesis",
+      "AWS Cost Explorer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Inspector identifies software vulnerabilities and exposure."
+  },
+  {
+    "id": "CLF-042",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "Which service helps discover sensitive data in S3?",
+    "options": [
+      "Amazon Macie",
+      "Amazon Connect",
+      "Amazon Lightsail",
+      "AWS DataSync"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Macie uses pattern matching and ML to discover sensitive S3 data."
+  },
+  {
+    "id": "CLF-043",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Where can customers download AWS compliance reports?",
+    "options": [
+      "AWS Artifact",
+      "Amazon Route 53",
+      "Amazon SNS",
+      "AWS Lambda"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Artifact offers access to AWS compliance documentation and agreements."
+  },
+  {
+    "id": "CLF-044",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Which service manages encryption keys?",
+    "options": [
+      "AWS Key Management Service",
+      "Amazon CloudWatch",
+      "Amazon CloudFront",
+      "AWS Organizations"
+    ],
+    "correctAnswer": 0,
+    "explanation": "KMS helps create and control cryptographic keys."
+  },
+  {
+    "id": "CLF-045",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "Which service stores and rotates application secrets?",
+    "options": [
+      "AWS Secrets Manager",
+      "Amazon S3 Glacier",
+      "Amazon VPC",
+      "AWS Trusted Advisor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Secrets Manager stores and can rotate supported secrets."
+  },
+  {
+    "id": "CLF-046",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "What does encryption in transit protect?",
+    "options": [
+      "Data moving between endpoints",
+      "Only deleted backups",
+      "Only unused CPU cycles",
+      "Public pricing pages"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Transport encryption protects communications over networks."
+  },
+  {
+    "id": "CLF-047",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "What does encryption at rest protect?",
+    "options": [
+      "Stored data",
+      "Network packets only",
+      "CPU utilization metrics only",
+      "DNS propagation only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Encryption at rest protects data on storage media."
+  },
+  {
+    "id": "CLF-048",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "What is an S3 bucket policy?",
+    "options": [
+      "A resource-based permissions policy",
+      "A server operating system",
+      "A billing discount",
+      "A load-balancer health check"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bucket policies grant or deny access to bucket resources."
+  },
+  {
+    "id": "CLF-049",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Which service protects web applications from common HTTP exploits?",
+    "options": [
+      "AWS WAF",
+      "Amazon EBS",
+      "AWS Glue",
+      "Amazon WorkSpaces"
+    ],
+    "correctAnswer": 0,
+    "explanation": "WAF filters web requests using configurable rules."
+  },
+  {
+    "id": "CLF-050",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "Which service helps protect against distributed denial-of-service attacks?",
+    "options": [
+      "AWS Shield",
+      "Amazon Athena",
+      "Amazon Aurora",
+      "AWS CodeBuild"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Shield provides DDoS protections for AWS workloads."
+  },
+  {
+    "id": "CLF-051",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "What is AWS Organizations used for?",
+    "options": [
+      "Central governance of multiple AWS accounts",
+      "Hosting static websites only",
+      "Issuing TLS certificates only",
+      "Sending SMS messages only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Organizations supports account grouping and policy governance."
+  },
+  {
+    "id": "CLF-052",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "What does an Organizations service control policy do?",
+    "options": [
+      "Set maximum available permissions for member accounts",
+      "Grant permissions directly to every user",
+      "Encrypt all network traffic",
+      "Create DNS zones"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SCPs act as guardrails and do not grant permissions by themselves."
+  },
+  {
+    "id": "CLF-053",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "question": "What does an AWS audit trail help establish?",
+    "options": [
+      "Who performed supported actions and when",
+      "Exact future monthly bills",
+      "Guaranteed zero downtime",
+      "Which users like a UI design"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Event records support investigations and accountability."
+  },
+  {
+    "id": "CLF-054",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "question": "Which tool can assess IAM policies for external access findings?",
+    "options": [
+      "IAM Access Analyzer",
+      "AWS Snowcone",
+      "Amazon Translate",
+      "Amazon MQ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Access Analyzer identifies resource access and policy issues."
+  },
+  {
+    "id": "CLF-055",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "question": "Which AWS feature enables private networking for resources?",
+    "options": [
+      "Amazon VPC",
+      "Amazon Polly",
+      "Amazon QuickSight",
+      "AWS Marketplace"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A VPC provides a logically isolated virtual network."
+  },
+  {
+    "id": "CLF-056",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service provides resizable virtual servers?",
+    "options": [
+      "Amazon EC2",
+      "Amazon S3",
+      "Amazon Route 53",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EC2 supplies virtual compute instances."
+  },
+  {
+    "id": "CLF-057",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service runs code without managing servers?",
+    "options": [
+      "AWS Lambda",
+      "Amazon EBS",
+      "Amazon Route 53",
+      "AWS Direct Connect"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lambda executes functions in response to events."
+  },
+  {
+    "id": "CLF-058",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service orchestrates containers using Kubernetes?",
+    "options": [
+      "Amazon EKS",
+      "Amazon RDS",
+      "Amazon S3",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EKS is a managed Kubernetes service."
+  },
+  {
+    "id": "CLF-059",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service orchestrates containers using AWS-native tooling?",
+    "options": [
+      "Amazon ECS",
+      "Amazon Route 53",
+      "AWS KMS",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 0,
+    "explanation": "ECS is AWS container orchestration."
+  },
+  {
+    "id": "CLF-060",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which compute option runs containers without managing EC2 hosts?",
+    "options": [
+      "AWS Fargate",
+      "Amazon EBS",
+      "AWS Artifact",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Fargate provides serverless container compute for supported orchestrators."
+  },
+  {
+    "id": "CLF-061",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service automatically adjusts EC2 instance count?",
+    "options": [
+      "Amazon EC2 Auto Scaling",
+      "AWS CloudTrail",
+      "Amazon Macie",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EC2 Auto Scaling adjusts instance capacity based on policies."
+  },
+  {
+    "id": "CLF-062",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service distributes incoming traffic among targets?",
+    "options": [
+      "Elastic Load Balancing",
+      "AWS Artifact",
+      "Amazon Polly",
+      "AWS Cost Explorer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Elastic Load Balancing routes traffic to healthy targets."
+  },
+  {
+    "id": "CLF-063",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service stores objects in buckets?",
+    "options": [
+      "Amazon S3",
+      "Amazon EBS",
+      "Amazon EFS",
+      "Amazon RDS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "S3 is object storage with buckets and objects."
+  },
+  {
+    "id": "CLF-064",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which storage service provides block volumes for EC2?",
+    "options": [
+      "Amazon EBS",
+      "Amazon Route 53",
+      "Amazon SQS",
+      "Amazon DynamoDB"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EBS provides persistent block storage for EC2."
+  },
+  {
+    "id": "CLF-065",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service provides shared elastic file storage for Linux workloads?",
+    "options": [
+      "Amazon EFS",
+      "Amazon S3 Glacier",
+      "AWS IAM",
+      "Amazon EventBridge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EFS is a managed NFS file system."
+  },
+  {
+    "id": "CLF-066",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which storage class is designed for long-term archival access?",
+    "options": [
+      "S3 Glacier Deep Archive",
+      "S3 Standard",
+      "EBS gp3",
+      "EFS Standard"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Deep Archive targets infrequently accessed long-term archives."
+  },
+  {
+    "id": "CLF-067",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service provides managed relational databases?",
+    "options": [
+      "Amazon RDS",
+      "Amazon SQS",
+      "Amazon CloudFront",
+      "AWS WAF"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RDS manages supported relational database engines."
+  },
+  {
+    "id": "CLF-068",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which AWS database is a managed NoSQL key-value and document service?",
+    "options": [
+      "Amazon DynamoDB",
+      "Amazon RDS for PostgreSQL",
+      "Amazon Redshift",
+      "Amazon EFS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DynamoDB is a serverless NoSQL database service."
+  },
+  {
+    "id": "CLF-069",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which database is compatible with MySQL and PostgreSQL?",
+    "options": [
+      "Amazon Aurora",
+      "Amazon Neptune",
+      "Amazon ElastiCache",
+      "Amazon DocumentDB"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Aurora is a managed relational engine compatible with MySQL and PostgreSQL."
+  },
+  {
+    "id": "CLF-070",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service is primarily a cloud data warehouse?",
+    "options": [
+      "Amazon Redshift",
+      "Amazon Route 53",
+      "Amazon SNS",
+      "AWS IAM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Redshift supports analytical SQL workloads."
+  },
+  {
+    "id": "CLF-071",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service provides in-memory caching?",
+    "options": [
+      "Amazon ElastiCache",
+      "Amazon S3",
+      "AWS Config",
+      "Amazon CloudTrail"
+    ],
+    "correctAnswer": 0,
+    "explanation": "ElastiCache supports managed in-memory caches."
+  },
+  {
+    "id": "CLF-072",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service provides managed DNS?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EC2",
+      "AWS Secrets Manager",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Route 53 manages DNS records and routing."
+  },
+  {
+    "id": "CLF-073",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service accelerates content delivery using edge locations?",
+    "options": [
+      "Amazon CloudFront",
+      "Amazon RDS",
+      "Amazon EBS",
+      "AWS Config"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudFront is a content delivery network."
+  },
+  {
+    "id": "CLF-074",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service creates a dedicated private connection to AWS?",
+    "options": [
+      "AWS Direct Connect",
+      "Amazon SNS",
+      "Amazon Polly",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Direct Connect provides dedicated connectivity options."
+  },
+  {
+    "id": "CLF-075",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service creates encrypted tunnels over the internet to a VPC?",
+    "options": [
+      "AWS Site-to-Site VPN",
+      "Amazon S3",
+      "Amazon DynamoDB",
+      "AWS Snowball"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Site-to-Site VPN uses IPsec tunnels."
+  },
+  {
+    "id": "CLF-076",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "What is an Availability Zone?",
+    "options": [
+      "An isolated location within an AWS Region",
+      "A customer billing account",
+      "A DNS record type",
+      "A support ticket queue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "AZs are isolated infrastructure locations in a Region."
+  },
+  {
+    "id": "CLF-077",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "What is an AWS Region?",
+    "options": [
+      "A geographic area containing multiple Availability Zones",
+      "A single EC2 instance",
+      "A security group rule",
+      "An S3 object version"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Regions are geographic areas with independent AZ infrastructure."
+  },
+  {
+    "id": "CLF-078",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service collects metrics and logs for monitoring?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS Artifact",
+      "Amazon Route 53",
+      "AWS Pricing Calculator"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudWatch provides observability metrics logs and alarms."
+  },
+  {
+    "id": "CLF-079",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service defines infrastructure using templates?",
+    "options": [
+      "AWS CloudFormation",
+      "Amazon Macie",
+      "Amazon Translate",
+      "Amazon SES"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudFormation provisions resources from declarative templates."
+  },
+  {
+    "id": "CLF-080",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service routes events from AWS services and SaaS applications?",
+    "options": [
+      "Amazon EventBridge",
+      "Amazon EBS",
+      "Amazon EFS",
+      "Amazon RDS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EventBridge is an event bus for event-driven integrations."
+  },
+  {
+    "id": "CLF-081",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service provides a managed message queue?",
+    "options": [
+      "Amazon SQS",
+      "Amazon CloudFront",
+      "AWS KMS",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SQS decouples applications using queues."
+  },
+  {
+    "id": "CLF-082",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service publishes messages to subscribers?",
+    "options": [
+      "Amazon SNS",
+      "Amazon EBS",
+      "Amazon VPC",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SNS provides pub-sub messaging and notifications."
+  },
+  {
+    "id": "CLF-083",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service orchestrates multi-step workflows?",
+    "options": [
+      "AWS Step Functions",
+      "Amazon Route 53",
+      "Amazon EFS",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Step Functions coordinates workflow states and tasks."
+  },
+  {
+    "id": "CLF-084",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service runs SQL queries directly against data in S3?",
+    "options": [
+      "Amazon Athena",
+      "Amazon EC2 Auto Scaling",
+      "Amazon SNS",
+      "AWS Shield"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Athena queries S3 data with SQL without provisioning servers."
+  },
+  {
+    "id": "CLF-085",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service supports data integration and ETL?",
+    "options": [
+      "AWS Glue",
+      "AWS WAF",
+      "Amazon Route 53",
+      "AWS IAM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glue provides managed data integration and ETL tools."
+  },
+  {
+    "id": "CLF-086",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service streams data for real-time processing?",
+    "options": [
+      "Amazon Kinesis",
+      "Amazon S3 Glacier",
+      "AWS Artifact",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kinesis supports real-time streaming workloads."
+  },
+  {
+    "id": "CLF-087",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service helps build machine learning models?",
+    "options": [
+      "Amazon SageMaker AI",
+      "Amazon Route 53",
+      "AWS Organizations",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SageMaker AI provides tools for ML development and deployment."
+  },
+  {
+    "id": "CLF-088",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "question": "Which service extracts text from images and documents?",
+    "options": [
+      "Amazon Textract",
+      "Amazon Route 53",
+      "Amazon EFS",
+      "AWS CloudTrail"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Textract extracts printed text handwriting and document structure."
+  },
+  {
+    "id": "CLF-089",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "question": "Which service translates text between languages?",
+    "options": [
+      "Amazon Translate",
+      "Amazon GuardDuty",
+      "Amazon EBS",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Translate provides neural machine translation."
+  },
+  {
+    "id": "CLF-090",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "question": "Which service helps migrate databases to AWS?",
+    "options": [
+      "AWS Database Migration Service",
+      "Amazon CloudFront",
+      "AWS WAF",
+      "Amazon SES"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DMS supports database migrations and ongoing replication."
+  },
+  {
+    "id": "CLF-091",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "question": "Which pricing option charges for compute use without a long-term commitment?",
+    "options": [
+      "On-Demand Instances",
+      "Savings Plans only",
+      "Dedicated Hosts only",
+      "Reserved Instances only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "On-Demand offers usage-based pricing without commitment."
+  },
+  {
+    "id": "CLF-092",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "question": "Which option can reduce cost for interruptible flexible EC2 workloads?",
+    "options": [
+      "Spot Instances",
+      "On-Demand Instances only",
+      "AWS Support",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Spot uses spare EC2 capacity and can be interrupted."
+  },
+  {
+    "id": "CLF-093",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "question": "Which purchase model offers discounts for committed compute usage?",
+    "options": [
+      "Savings Plans",
+      "Pay-as-you-go with no commitment",
+      "Free Tier only",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Savings Plans exchange a usage commitment for discounted rates."
+  },
+  {
+    "id": "CLF-094",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "question": "What does AWS Free Tier provide?",
+    "options": [
+      "Eligible free usage within specified limits",
+      "Unlimited free resources forever",
+      "Free enterprise support for all accounts",
+      "Free data transfer everywhere"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Free Tier benefits have service-specific eligibility and limits."
+  },
+  {
+    "id": "CLF-095",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "question": "Which tool estimates planned AWS workload costs?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS CloudTrail",
+      "AWS IAM",
+      "Amazon Macie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pricing Calculator models expected service charges."
+  },
+  {
+    "id": "CLF-096",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "question": "Which tool visualizes historical spending and forecasts?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS Shield",
+      "Amazon Route 53",
+      "Amazon EFS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cost Explorer analyzes costs and usage trends."
+  },
+  {
+    "id": "CLF-097",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "question": "Which service sends alerts when spending crosses defined thresholds?",
+    "options": [
+      "AWS Budgets",
+      "AWS WAF",
+      "Amazon Athena",
+      "Amazon VPC"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Budgets tracks cost or usage against configured budgets."
+  },
+  {
+    "id": "CLF-098",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "question": "What is a consolidated billing benefit of AWS Organizations?",
+    "options": [
+      "Combined billing across linked accounts",
+      "All usage becomes free",
+      "All accounts share root credentials",
+      "No need to monitor costs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Consolidated billing centralizes charges and may combine eligible discounts."
+  },
+  {
+    "id": "CLF-099",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "question": "Which feature helps categorize AWS spending by project?",
+    "options": [
+      "Cost allocation tags",
+      "Security group rules",
+      "CloudFront invalidations",
+      "IAM password policies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Activated cost allocation tags enable spending analysis by tag."
+  },
+  {
+    "id": "CLF-100",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "question": "Which tool provides checks for cost optimization and service limits?",
+    "options": [
+      "AWS Trusted Advisor",
+      "Amazon SQS",
+      "Amazon EBS",
+      "Amazon Polly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trusted Advisor provides checks and recommendations across categories."
+  },
+  {
+    "id": "CLF-101",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "question": "Which AWS Support plan is included for all customers?",
+    "options": [
+      "Basic Support",
+      "Enterprise Support",
+      "Business Support+",
+      "Enterprise On-Ramp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Basic Support is available to AWS customers without an additional support plan charge."
+  },
+  {
+    "id": "CLF-102",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "question": "Where can users ask community questions about AWS services?",
+    "options": [
+      "AWS re:Post",
+      "Amazon EBS",
+      "AWS KMS",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 0,
+    "explanation": "re:Post is a community knowledge and Q&A resource."
+  },
+  {
+    "id": "CLF-103",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "question": "Which cost category commonly depends on outbound data transfer?",
+    "options": [
+      "Data transfer out to the internet",
+      "IAM policy attachment",
+      "Creating an AWS account",
+      "Reading public documentation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Outbound data transfer may incur charges depending on service and allowances."
+  },
+  {
+    "id": "CLF-104",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "question": "What does a cost anomaly detection tool help identify?",
+    "options": [
+      "Unusual spending patterns",
+      "Malicious network packets exclusively",
+      "Failed password attempts exclusively",
+      "Software vulnerabilities exclusively"
+    ],
+    "correctAnswer": 0,
+    "explanation": "AWS Cost Anomaly Detection identifies atypical cost changes."
+  },
+  {
+    "id": "CLF-105",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "question": "Which tool provides detailed line-item AWS billing and usage data?",
+    "options": [
+      "AWS Cost and Usage Report",
+      "AWS Shield",
+      "Amazon Route 53",
+      "Amazon EFS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cost and Usage Reports provide granular billing records."
+  },
+  {
+    "id": "CLF-106",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-106: A company has two independent requirements: (1) a retailer has unpredictable holiday traffic; (2) a finance team wants to replace large server purchases with usage charges. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Data residency",
+      "Fixed capacity",
+      "Variable operating expense",
+      "Elasticity",
+      "Manual procurement"
+    ],
+    "explanation": "Elasticity matches capacity to fluctuating demand. Cloud pay-as-you-go shifts some capital spending to variable operating costs.",
+    "correctAnswers": [
+      2,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-107",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A finance team wants to replace large server purchases with usage charges. Which option best addresses this requirement?",
+    "options": [
+      "Variable operating expense",
+      "Fixed capital expense",
+      "Guaranteed free computing",
+      "Software licensing elimination"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cloud pay-as-you-go shifts some capital spending to variable operating costs."
+  },
+  {
+    "id": "CLF-108",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A startup needs to deploy a test environment in minutes. Which option best addresses this requirement?",
+    "options": [
+      "Manual rack installation",
+      "Long-term hardware contracts",
+      "Cloud agility",
+      "Physical procurement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On-demand provisioning accelerates experimentation."
+  },
+  {
+    "id": "CLF-109",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A global business wants applications closer to customers in multiple countries. Which option best addresses this requirement?",
+    "options": [
+      "One security group",
+      "One local Availability Zone",
+      "Global AWS Regions",
+      "One subnet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Multiple geographic Regions enable geographic reach and regional deployments."
+  },
+  {
+    "id": "CLF-110",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An online store must survive the loss of one data center within a Region. Which option best addresses this requirement?",
+    "options": [
+      "Single-AZ hosting",
+      "One EC2 instance",
+      "Local instance store only",
+      "Multi-AZ deployment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Separate Availability Zones reduce the effect of a zone outage."
+  },
+  {
+    "id": "CLF-111",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team wants its application to continue working when a component fails. Which option best addresses this requirement?",
+    "options": [
+      "Cost allocation",
+      "Fault tolerance",
+      "Manual patching",
+      "Data classification"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Redundancy and failover can maintain operation despite component failures."
+  },
+  {
+    "id": "CLF-112",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An application must recover after a major regional disruption. Which option best addresses this requirement?",
+    "options": [
+      "Disaster recovery planning",
+      "One AZ only",
+      "Disabling backups",
+      "Removing monitoring"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Recovery plans define restoration processes and recovery objectives."
+  },
+  {
+    "id": "CLF-113",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An architect wants to improve operational procedures and learn from failures. Which option best addresses this requirement?",
+    "options": [
+      "Sustainability pillar",
+      "Performance Efficiency pillar",
+      "Cost Optimization pillar",
+      "Operational Excellence pillar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Operational Excellence emphasizes operations and continuous improvement."
+  },
+  {
+    "id": "CLF-114",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-114: A company has two independent requirements: (1) an architect must protect customer data and control access; (2) an application needs to recover quickly from infrastructure failures. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Sustainability pillar",
+      "Cost Optimization pillar",
+      "Reliability pillar",
+      "Security pillar",
+      "AWS Billing Conductor"
+    ],
+    "explanation": "The Security pillar focuses on protecting systems and information. Reliability covers recovery, resilience and availability requirements.",
+    "correctAnswers": [
+      2,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-115",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An application needs to recover quickly from infrastructure failures. Which option best addresses this requirement?",
+    "options": [
+      "Security pillar",
+      "Reliability pillar",
+      "Sustainability pillar",
+      "Cost Optimization pillar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Reliability covers recovery, resilience and availability requirements."
+  },
+  {
+    "id": "CLF-116",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company wants to use the right resources as demand changes. Which option best addresses this requirement?",
+    "options": [
+      "Operational Excellence pillar",
+      "Performance Efficiency pillar",
+      "Security pillar",
+      "Sustainability pillar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Performance Efficiency focuses on efficient resource selection and adaptation."
+  },
+  {
+    "id": "CLF-117",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team wants to avoid unused cloud spending while preserving business value. Which option best addresses this requirement?",
+    "options": [
+      "Reliability pillar",
+      "Cost Optimization pillar",
+      "Security pillar",
+      "Operational Excellence pillar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cost Optimization aligns expenditure with value."
+  },
+  {
+    "id": "CLF-118",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A company wants to reduce the environmental footprint of workloads. Which option best addresses this requirement?",
+    "options": [
+      "Operational Excellence pillar",
+      "Sustainability pillar",
+      "Reliability pillar",
+      "Security pillar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sustainability seeks to minimize environmental impacts."
+  },
+  {
+    "id": "CLF-119",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team wants a structured review of workload architecture against AWS best practices. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "AWS Well-Architected Tool",
+      "AWS Artifact",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Well-Architected Tool reviews workloads against framework pillars."
+  },
+  {
+    "id": "CLF-120",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A migration team wants to move servers with minimal application changes. Which option best addresses this requirement?",
+    "options": [
+      "Rehosting",
+      "Retiring",
+      "Refactoring",
+      "Repurchasing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rehosting is lift and shift, retaining most application design."
+  },
+  {
+    "id": "CLF-121",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company wants to rebuild an application around managed cloud-native services. Which option best addresses this requirement?",
+    "options": [
+      "Relocating",
+      "Rehosting",
+      "Retaining",
+      "Refactoring"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Refactoring changes architecture to exploit cloud capabilities."
+  },
+  {
+    "id": "CLF-122",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-122: A company has two independent requirements: (1) a company replaces a custom CRM with a SaaS CRM; (2) a business decides to stop running an obsolete application. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Relocating",
+      "Retiring",
+      "Retaining",
+      "Rehosting",
+      "Repurchasing"
+    ],
+    "explanation": "Repurchasing replaces an existing application with a different product, often SaaS. Retiring removes applications that are no longer needed.",
+    "correctAnswers": [
+      1,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-123",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A business decides to stop running an obsolete application. Which option best addresses this requirement?",
+    "options": [
+      "Replatforming",
+      "Retiring",
+      "Refactoring",
+      "Rehosting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Retiring removes applications that are no longer needed."
+  },
+  {
+    "id": "CLF-124",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team moves a database to a managed engine with limited application changes. Which option best addresses this requirement?",
+    "options": [
+      "Repurchasing",
+      "Rehosting unchanged",
+      "Replatforming",
+      "Retiring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Replatforming introduces targeted platform optimizations without full redesign."
+  },
+  {
+    "id": "CLF-125",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A legacy application must stay on premises because of contractual constraints. Which option best addresses this requirement?",
+    "options": [
+      "Repurchasing",
+      "Retaining",
+      "Retiring",
+      "Refactoring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Retaining keeps a workload in its existing environment."
+  },
+  {
+    "id": "CLF-126",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A business wants to assess people, process, and technology readiness for AWS adoption. Which option best addresses this requirement?",
+    "options": [
+      "AWS WAF",
+      "Amazon Athena",
+      "AWS Cloud Adoption Framework",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "AWS CAF provides perspectives and guidance for organizational transformation."
+  },
+  {
+    "id": "CLF-127",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An IT manager wants to estimate total ownership cost including facilities and operations. Which option best addresses this requirement?",
+    "options": [
+      "Total cost of ownership analysis",
+      "EC2 CPU credits",
+      "Security group rules",
+      "DNS caching"
+    ],
+    "correctAnswer": 0,
+    "explanation": "TCO considers infrastructure and operating costs, not just instance prices."
+  },
+  {
+    "id": "CLF-128",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team wants to avoid purchasing capacity for predicted peak demand. Which option best addresses this requirement?",
+    "options": [
+      "Single-AZ design",
+      "Fixed overprovisioning",
+      "On-demand provisioning",
+      "Upfront hardware purchases"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On-demand capacity reduces the need to guess long-term demand."
+  },
+  {
+    "id": "CLF-129",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A growing company wants lower per-unit costs from a large cloud provider. Which option best addresses this requirement?",
+    "options": [
+      "Single-user tenancy",
+      "Economies of scale",
+      "Manual provisioning",
+      "Dedicated hardware purchases"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cloud providers can spread infrastructure costs across many customers."
+  },
+  {
+    "id": "CLF-130",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-130: A company has two independent requirements: (1) a team adds more servers instead of making one server larger; (2) a team increases memory and CPU of one server. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Vertical scaling",
+      "Encryption at rest",
+      "Horizontal scaling",
+      "DNS routing",
+      "AWS Billing Conductor"
+    ],
+    "explanation": "Horizontal scaling adds parallel instances. Vertical scaling increases resources of one machine.",
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-131",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team increases memory and CPU of one server. Which option best addresses this requirement?",
+    "options": [
+      "Data replication",
+      "Horizontal scaling",
+      "Multi-Region failover",
+      "Vertical scaling"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Vertical scaling increases resources of one machine."
+  },
+  {
+    "id": "CLF-132",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A business needs to distinguish recovery time from acceptable data loss. Which option best addresses this requirement?",
+    "options": [
+      "RTO and RPO",
+      "VPC and subnet",
+      "CPU and RAM",
+      "MFA and IAM"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RTO targets restoration time; RPO targets acceptable data-loss interval."
+  },
+  {
+    "id": "CLF-133",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A migration team wants to identify server dependencies before migration. Which option best addresses this requirement?",
+    "options": [
+      "Purchase fixed hardware",
+      "Discovery and assessment",
+      "Disable audit logs",
+      "Remove all backups"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Discovery identifies application dependencies and migration scope."
+  },
+  {
+    "id": "CLF-134",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a retailer has unpredictable holiday traffic. What is the most appropriate choice?",
+    "options": [
+      "Data residency",
+      "Elasticity",
+      "Manual procurement",
+      "Fixed capacity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Elasticity matches capacity to fluctuating demand."
+  },
+  {
+    "id": "CLF-135",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a finance team wants to replace large server purchases with usage charges. What is the most appropriate choice?",
+    "options": [
+      "Fixed capital expense",
+      "Variable operating expense",
+      "Software licensing elimination",
+      "Guaranteed free computing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cloud pay-as-you-go shifts some capital spending to variable operating costs."
+  },
+  {
+    "id": "CLF-136",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a startup needs to deploy a test environment in minutes. What is the most appropriate choice?",
+    "options": [
+      "Manual rack installation",
+      "Long-term hardware contracts",
+      "Cloud agility",
+      "Physical procurement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On-demand provisioning accelerates experimentation."
+  },
+  {
+    "id": "CLF-137",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a global business wants applications closer to customers in multiple countries. What is the most appropriate choice?",
+    "options": [
+      "One local Availability Zone",
+      "Global AWS Regions",
+      "One subnet",
+      "One security group"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Multiple geographic Regions enable geographic reach and regional deployments."
+  },
+  {
+    "id": "CLF-138",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-138: A company has two independent requirements: (1) an online store must survive the loss of one data center within a Region; (2) a team wants its application to continue working when a component fails. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "One EC2 instance",
+      "Multi-AZ deployment",
+      "Single-AZ hosting",
+      "Local instance store only",
+      "Fault tolerance"
+    ],
+    "explanation": "Separate Availability Zones reduce the effect of a zone outage. Redundancy and failover can maintain operation despite component failures.",
+    "correctAnswers": [
+      1,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-139",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants its application to continue working when a component fails. What is the most appropriate choice?",
+    "options": [
+      "Cost allocation",
+      "Manual patching",
+      "Data classification",
+      "Fault tolerance"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Redundancy and failover can maintain operation despite component failures."
+  },
+  {
+    "id": "CLF-140",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application must recover after a major regional disruption. What is the most appropriate choice?",
+    "options": [
+      "Disaster recovery planning",
+      "Removing monitoring",
+      "One AZ only",
+      "Disabling backups"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Recovery plans define restoration processes and recovery objectives."
+  },
+  {
+    "id": "CLF-141",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an architect wants to improve operational procedures and learn from failures. What is the most appropriate choice?",
+    "options": [
+      "Performance Efficiency pillar",
+      "Cost Optimization pillar",
+      "Sustainability pillar",
+      "Operational Excellence pillar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Operational Excellence emphasizes operations and continuous improvement."
+  },
+  {
+    "id": "CLF-142",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an architect must protect customer data and control access. What is the most appropriate choice?",
+    "options": [
+      "Security pillar",
+      "Reliability pillar",
+      "Sustainability pillar",
+      "Cost Optimization pillar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Security pillar focuses on protecting systems and information."
+  },
+  {
+    "id": "CLF-143",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application needs to recover quickly from infrastructure failures. What is the most appropriate choice?",
+    "options": [
+      "Reliability pillar",
+      "Security pillar",
+      "Sustainability pillar",
+      "Cost Optimization pillar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Reliability covers recovery, resilience and availability requirements."
+  },
+  {
+    "id": "CLF-144",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company wants to use the right resources as demand changes. What is the most appropriate choice?",
+    "options": [
+      "Sustainability pillar",
+      "Security pillar",
+      "Performance Efficiency pillar",
+      "Operational Excellence pillar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Performance Efficiency focuses on efficient resource selection and adaptation."
+  },
+  {
+    "id": "CLF-145",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to avoid unused cloud spending while preserving business value. What is the most appropriate choice?",
+    "options": [
+      "Reliability pillar",
+      "Security pillar",
+      "Cost Optimization pillar",
+      "Operational Excellence pillar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cost Optimization aligns expenditure with value."
+  },
+  {
+    "id": "CLF-146",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-146: A company has two independent requirements: (1) a company wants to reduce the environmental footprint of workloads; (2) a team wants a structured review of workload architecture against AWS best practices. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Sustainability pillar",
+      "Operational Excellence pillar",
+      "Reliability pillar",
+      "Security pillar",
+      "AWS Well-Architected Tool"
+    ],
+    "explanation": "Sustainability seeks to minimize environmental impacts. The Well-Architected Tool reviews workloads against framework pillars.",
+    "correctAnswers": [
+      0,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-147",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants a structured review of workload architecture against AWS best practices. What is the most appropriate choice?",
+    "options": [
+      "Amazon Route 53",
+      "AWS Budgets",
+      "AWS Artifact",
+      "AWS Well-Architected Tool"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Well-Architected Tool reviews workloads against framework pillars."
+  },
+  {
+    "id": "CLF-148",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a migration team wants to move servers with minimal application changes. What is the most appropriate choice?",
+    "options": [
+      "Retiring",
+      "Rehosting",
+      "Refactoring",
+      "Repurchasing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rehosting is lift and shift, retaining most application design."
+  },
+  {
+    "id": "CLF-149",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company wants to rebuild an application around managed cloud-native services. What is the most appropriate choice?",
+    "options": [
+      "Retaining",
+      "Rehosting",
+      "Refactoring",
+      "Relocating"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Refactoring changes architecture to exploit cloud capabilities."
+  },
+  {
+    "id": "CLF-150",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company replaces a custom CRM with a SaaS CRM. What is the most appropriate choice?",
+    "options": [
+      "Relocating",
+      "Repurchasing",
+      "Rehosting",
+      "Retaining"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Repurchasing replaces an existing application with a different product, often SaaS."
+  },
+  {
+    "id": "CLF-151",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a business decides to stop running an obsolete application. What is the most appropriate choice?",
+    "options": [
+      "Refactoring",
+      "Replatforming",
+      "Retiring",
+      "Rehosting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Retiring removes applications that are no longer needed."
+  },
+  {
+    "id": "CLF-152",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team moves a database to a managed engine with limited application changes. What is the most appropriate choice?",
+    "options": [
+      "Rehosting unchanged",
+      "Repurchasing",
+      "Retiring",
+      "Replatforming"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Replatforming introduces targeted platform optimizations without full redesign."
+  },
+  {
+    "id": "CLF-153",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a legacy application must stay on premises because of contractual constraints. What is the most appropriate choice?",
+    "options": [
+      "Refactoring",
+      "Retaining",
+      "Repurchasing",
+      "Retiring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Retaining keeps a workload in its existing environment."
+  },
+  {
+    "id": "CLF-154",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-154: A company has two independent requirements: (1) a business wants to assess people, process, and technology readiness for AWS adoption; (2) an IT manager wants to estimate total ownership cost including facilities and operations. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon SQS",
+      "Total cost of ownership analysis",
+      "Amazon Athena",
+      "AWS WAF",
+      "AWS Cloud Adoption Framework"
+    ],
+    "explanation": "AWS CAF provides perspectives and guidance for organizational transformation. TCO considers infrastructure and operating costs, not just instance prices.",
+    "correctAnswers": [
+      1,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-155",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an IT manager wants to estimate total ownership cost including facilities and operations. What is the most appropriate choice?",
+    "options": [
+      "Total cost of ownership analysis",
+      "DNS caching",
+      "EC2 CPU credits",
+      "Security group rules"
+    ],
+    "correctAnswer": 0,
+    "explanation": "TCO considers infrastructure and operating costs, not just instance prices."
+  },
+  {
+    "id": "CLF-156",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to avoid purchasing capacity for predicted peak demand. What is the most appropriate choice?",
+    "options": [
+      "On-demand provisioning",
+      "Single-AZ design",
+      "Fixed overprovisioning",
+      "Upfront hardware purchases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "On-demand capacity reduces the need to guess long-term demand."
+  },
+  {
+    "id": "CLF-157",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a growing company wants lower per-unit costs from a large cloud provider. What is the most appropriate choice?",
+    "options": [
+      "Dedicated hardware purchases",
+      "Single-user tenancy",
+      "Manual provisioning",
+      "Economies of scale"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cloud providers can spread infrastructure costs across many customers."
+  },
+  {
+    "id": "CLF-158",
+    "domain": "Cloud Concepts",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team adds more servers instead of making one server larger. What is the most appropriate choice?",
+    "options": [
+      "Encryption at rest",
+      "DNS routing",
+      "Horizontal scaling",
+      "Vertical scaling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Horizontal scaling adds parallel instances."
+  },
+  {
+    "id": "CLF-159",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team increases memory and CPU of one server. What is the most appropriate choice?",
+    "options": [
+      "Data replication",
+      "Multi-Region failover",
+      "Vertical scaling",
+      "Horizontal scaling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Vertical scaling increases resources of one machine."
+  },
+  {
+    "id": "CLF-160",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a business needs to distinguish recovery time from acceptable data loss. What is the most appropriate choice?",
+    "options": [
+      "VPC and subnet",
+      "CPU and RAM",
+      "RTO and RPO",
+      "MFA and IAM"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RTO targets restoration time; RPO targets acceptable data-loss interval."
+  },
+  {
+    "id": "CLF-161",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a migration team wants to identify server dependencies before migration. What is the most appropriate choice?",
+    "options": [
+      "Purchase fixed hardware",
+      "Disable audit logs",
+      "Remove all backups",
+      "Discovery and assessment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Discovery identifies application dependencies and migration scope."
+  },
+  {
+    "id": "CLF-162",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-162: A company has two independent requirements: (1) a retailer has unpredictable holiday traffic; (2) a finance team wants to replace large server purchases with usage charges. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Data residency",
+      "Manual procurement",
+      "Variable operating expense",
+      "Fixed capacity",
+      "Elasticity"
+    ],
+    "explanation": "Elasticity matches capacity to fluctuating demand. Cloud pay-as-you-go shifts some capital spending to variable operating costs.",
+    "correctAnswers": [
+      2,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-163",
+    "domain": "Cloud Concepts",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a finance team wants to replace large server purchases with usage charges?",
+    "options": [
+      "Variable operating expense",
+      "Guaranteed free computing",
+      "Fixed capital expense",
+      "Software licensing elimination"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cloud pay-as-you-go shifts some capital spending to variable operating costs."
+  },
+  {
+    "id": "CLF-164",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a startup needs to deploy a test environment in minutes?",
+    "options": [
+      "Physical procurement",
+      "Manual rack installation",
+      "Long-term hardware contracts",
+      "Cloud agility"
+    ],
+    "correctAnswer": 3,
+    "explanation": "On-demand provisioning accelerates experimentation."
+  },
+  {
+    "id": "CLF-165",
+    "domain": "Cloud Concepts",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a global business wants applications closer to customers in multiple countries?",
+    "options": [
+      "One subnet",
+      "Global AWS Regions",
+      "One security group",
+      "One local Availability Zone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Multiple geographic Regions enable geographic reach and regional deployments."
+  },
+  {
+    "id": "CLF-166",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-166: A company has two independent requirements: (1) a company needs to protect the physical facilities hosting AWS hardware; (2) an EC2 team needs to install operating system security patches. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Customer IAM policy",
+      "Customer data classification",
+      "Customer responsibility for EC2 guest OS",
+      "Customer application patching",
+      "AWS responsibility for security of the cloud"
+    ],
+    "explanation": "AWS secures physical data centers and underlying cloud infrastructure. EC2 customers manage guest OS updates and application security.",
+    "correctAnswers": [
+      2,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-167",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An EC2 team needs to install operating system security patches. Which option best addresses this requirement?",
+    "options": [
+      "AWS Artifact",
+      "Customer responsibility for EC2 guest OS",
+      "AWS physical security team",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EC2 customers manage guest OS updates and application security."
+  },
+  {
+    "id": "CLF-168",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An RDS customer needs to manage who can read business records. Which option best addresses this requirement?",
+    "options": [
+      "AWS hardware disposal",
+      "AWS physical data center controls",
+      "AWS hypervisor patching",
+      "Customer data access controls"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Customers remain responsible for data permissions and classification."
+  },
+  {
+    "id": "CLF-169",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A developer needs EC2 to read S3 without storing permanent access keys. Which option best addresses this requirement?",
+    "options": [
+      "IAM role for EC2",
+      "Public S3 bucket",
+      "Root access keys",
+      "Shared IAM user password"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An instance role provides temporary credentials through the instance profile."
+  },
+  {
+    "id": "CLF-170",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An auditor asks which principal changed a security group yesterday. Which option best addresses this requirement?",
+    "options": [
+      "AWS Budgets",
+      "AWS CloudTrail",
+      "AWS Cost Explorer",
+      "Amazon CloudWatch metrics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "CloudTrail records supported API and account activity."
+  },
+  {
+    "id": "CLF-171",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A compliance team wants to evaluate whether resource configurations meet rules. Which option best addresses this requirement?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS CloudTrail only",
+      "Amazon SNS",
+      "AWS Config"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Config records configuration history and evaluates compliance rules."
+  },
+  {
+    "id": "CLF-172",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company needs AWS compliance reports for an audit. Which option best addresses this requirement?",
+    "options": [
+      "AWS KMS",
+      "Amazon Macie",
+      "AWS Shield",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Artifact provides AWS compliance documents and agreements."
+  },
+  {
+    "id": "CLF-173",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An organization wants centrally managed access to several AWS accounts for employees. Which option best addresses this requirement?",
+    "options": [
+      "AWS WAF",
+      "IAM Identity Center",
+      "Amazon Cognito user pools",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "IAM Identity Center supports workforce SSO and account assignments."
+  },
+  {
+    "id": "CLF-174",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-174: A company has two independent requirements: (1) a service needs short-lived credentials to assume a role in another account; (2) a team wants to limit user permissions to only required actions. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Least privilege",
+      "AWS STS",
+      "Amazon CloudFront",
+      "AWS KMS",
+      "Amazon S3"
+    ],
+    "explanation": "STS issues temporary credentials for role assumption. Least privilege minimizes unnecessary permissions.",
+    "correctAnswers": [
+      0,
+      1
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-175",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team wants to limit user permissions to only required actions. Which option best addresses this requirement?",
+    "options": [
+      "Least privilege",
+      "Shared root user",
+      "AdministratorAccess everywhere",
+      "Public bucket policy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Least privilege minimizes unnecessary permissions."
+  },
+  {
+    "id": "CLF-176",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An organization wants account-wide permission guardrails across member accounts. Which option best addresses this requirement?",
+    "options": [
+      "CloudWatch alarms",
+      "Route 53 policies",
+      "Service control policies",
+      "IAM group membership only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "SCPs set permission boundaries but do not grant permissions."
+  },
+  {
+    "id": "CLF-177",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A company needs to group and govern multiple AWS accounts. Which option best addresses this requirement?",
+    "options": [
+      "AWS Glue",
+      "Amazon Inspector",
+      "Amazon EBS",
+      "AWS Organizations"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Organizations supports account grouping, governance and billing."
+  },
+  {
+    "id": "CLF-178",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team wants to discover potentially malicious AWS API behavior. Which option best addresses this requirement?",
+    "options": [
+      "AWS Budgets",
+      "Amazon GuardDuty",
+      "AWS Config",
+      "Amazon Macie"
+    ],
+    "correctAnswer": 1,
+    "explanation": "GuardDuty detects suspicious activity using threat intelligence and signals."
+  },
+  {
+    "id": "CLF-179",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A security team wants a consolidated view of findings from security tools. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EFS",
+      "AWS Security Hub",
+      "AWS DataSync"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Security Hub centralizes findings from supported integrations."
+  },
+  {
+    "id": "CLF-180",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team needs to identify vulnerable packages in EC2 workloads. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Macie",
+      "AWS WAF",
+      "Amazon Inspector",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Inspector scans supported workloads for software vulnerabilities."
+  },
+  {
+    "id": "CLF-181",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A privacy team wants to locate personal information in S3 objects. Which option best addresses this requirement?",
+    "options": [
+      "AWS Budgets",
+      "AWS Shield",
+      "Amazon Macie",
+      "Amazon GuardDuty"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Macie discovers sensitive data in S3."
+  },
+  {
+    "id": "CLF-182",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-182: A company has two independent requirements: (1) an application needs centrally controlled encryption keys; (2) an application must securely store and rotate database credentials. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS KMS",
+      "Amazon Route 53",
+      "AWS Secrets Manager",
+      "AWS Organizations",
+      "AWS WAF"
+    ],
+    "explanation": "KMS manages cryptographic keys and usage permissions. Secrets Manager stores secrets and supports rotation.",
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-183",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An application must securely store and rotate database credentials. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Athena",
+      "AWS Config",
+      "Amazon CloudFront",
+      "AWS Secrets Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Secrets Manager stores secrets and supports rotation."
+  },
+  {
+    "id": "CLF-184",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A website needs protection from common malicious HTTP request patterns. Which option best addresses this requirement?",
+    "options": [
+      "AWS CloudTrail",
+      "AWS WAF",
+      "Amazon EBS",
+      "AWS Shield only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "WAF filters HTTP(S) requests with rules and web ACLs."
+  },
+  {
+    "id": "CLF-185",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A public application needs DDoS protection. Which option best addresses this requirement?",
+    "options": [
+      "AWS Shield",
+      "AWS Budgets",
+      "Amazon RDS",
+      "AWS Glue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Shield provides protection against distributed denial-of-service attacks."
+  },
+  {
+    "id": "CLF-186",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company wants to prevent root account compromise. Which option best addresses this requirement?",
+    "options": [
+      "Disable audit logging",
+      "MFA on root user",
+      "Shared root password",
+      "Root access keys in code"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Protect root with MFA and avoid routine use."
+  },
+  {
+    "id": "CLF-187",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An administrator wants to share a permission set with several IAM users. Which option best addresses this requirement?",
+    "options": [
+      "Security group",
+      "S3 lifecycle rule",
+      "IAM group",
+      "VPC subnet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IAM groups simplify assigning permissions to IAM users."
+  },
+  {
+    "id": "CLF-188",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A security team needs to find resources shared with external principals. Which option best addresses this requirement?",
+    "options": [
+      "AWS Pricing Calculator",
+      "Amazon SQS",
+      "IAM Access Analyzer",
+      "AWS Cost Explorer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Access Analyzer identifies external or public access paths for supported resources."
+  },
+  {
+    "id": "CLF-189",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An organization needs to manage firewall rules across many accounts. Which option best addresses this requirement?",
+    "options": [
+      "AWS Artifact",
+      "AWS Firewall Manager",
+      "Amazon Athena",
+      "AWS Glue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Firewall Manager centrally manages supported security policies."
+  },
+  {
+    "id": "CLF-190",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-190: A company has two independent requirements: (1) a developer wants an HTTPS certificate for an Application Load Balancer; (2) a company needs to verify who can access a specific S3 bucket. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Budgets",
+      "Amazon SQS",
+      "S3 bucket policy and IAM evaluation",
+      "AWS Config",
+      "AWS Certificate Manager"
+    ],
+    "explanation": "ACM provisions and manages supported TLS certificates. Resource and identity policies participate in access decisions.",
+    "correctAnswers": [
+      2,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-191",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company needs to verify who can access a specific S3 bucket. Which option best addresses this requirement?",
+    "options": [
+      "Cost allocation tags",
+      "EC2 placement group",
+      "S3 lifecycle expiration",
+      "S3 bucket policy and IAM evaluation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Resource and identity policies participate in access decisions."
+  },
+  {
+    "id": "CLF-192",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A security officer wants to restrict inbound EC2 traffic at the instance level. Which option best addresses this requirement?",
+    "options": [
+      "AWS Artifact",
+      "AWS Budgets",
+      "Cost Explorer",
+      "Security groups"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Security groups are stateful virtual firewalls for network interfaces."
+  },
+  {
+    "id": "CLF-193",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A network administrator needs stateless subnet-level traffic controls. Which option best addresses this requirement?",
+    "options": [
+      "Network ACLs",
+      "IAM groups",
+      "Security groups",
+      "S3 bucket policies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Network ACLs are stateless and operate at subnet boundaries."
+  },
+  {
+    "id": "CLF-194",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team wants to encrypt connections between users and a web application. Which option best addresses this requirement?",
+    "options": [
+      "CloudWatch dashboards",
+      "S3 lifecycle rules",
+      "TLS/HTTPS",
+      "Spot pricing"
+    ],
+    "correctAnswer": 2,
+    "explanation": "TLS encrypts data in transit."
+  },
+  {
+    "id": "CLF-195",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team wants to encrypt stored EBS volume data. Which option best addresses this requirement?",
+    "options": [
+      "Route 53 routing",
+      "SNS topics",
+      "EBS encryption",
+      "EC2 Auto Scaling"
+    ],
+    "correctAnswer": 2,
+    "explanation": "EBS encryption protects volume data at rest."
+  },
+  {
+    "id": "CLF-196",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An auditor wants evidence collection for compliance assessments. Which option best addresses this requirement?",
+    "options": [
+      "Amazon CloudFront",
+      "Amazon GuardDuty",
+      "AWS Shield",
+      "AWS Audit Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Audit Manager helps collect and organize evidence for audits."
+  },
+  {
+    "id": "CLF-197",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A business wants customer sign-up and login for a mobile app. Which option best addresses this requirement?",
+    "options": [
+      "AWS STS alone",
+      "AWS Organizations",
+      "IAM Identity Center for workforce",
+      "Amazon Cognito"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cognito provides customer-facing application identity features."
+  },
+  {
+    "id": "CLF-198",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-198: A company has two independent requirements: (1) a team wants to investigate relationships surrounding security findings; (2) a compliance manager needs a centrally governed multi-account landing zone. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon Route 53",
+      "AWS Control Tower",
+      "AWS Budgets",
+      "Amazon Detective",
+      "Amazon Athena"
+    ],
+    "explanation": "Detective helps investigate suspicious activity and related entities. Control Tower helps establish and govern a landing zone.",
+    "correctAnswers": [
+      1,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-199",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A compliance manager needs a centrally governed multi-account landing zone. Which option best addresses this requirement?",
+    "options": [
+      "Amazon SES",
+      "AWS Control Tower",
+      "Amazon CloudFront",
+      "AWS Lambda"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Control Tower helps establish and govern a landing zone."
+  },
+  {
+    "id": "CLF-200",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A service must use cryptographic hardware dedicated to the customer. Which option best addresses this requirement?",
+    "options": [
+      "AWS WAF",
+      "AWS Budgets",
+      "Amazon SQS",
+      "AWS CloudHSM"
+    ],
+    "correctAnswer": 3,
+    "explanation": "CloudHSM provides dedicated HSMs under customer control."
+  },
+  {
+    "id": "CLF-201",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs to protect the physical facilities hosting AWS hardware. What is the most appropriate choice?",
+    "options": [
+      "Customer application patching",
+      "AWS responsibility for security of the cloud",
+      "Customer data classification",
+      "Customer IAM policy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "AWS secures physical data centers and underlying cloud infrastructure."
+  },
+  {
+    "id": "CLF-202",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an EC2 team needs to install operating system security patches. What is the most appropriate choice?",
+    "options": [
+      "AWS physical security team",
+      "Customer responsibility for EC2 guest OS",
+      "AWS Artifact",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EC2 customers manage guest OS updates and application security."
+  },
+  {
+    "id": "CLF-203",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an RDS customer needs to manage who can read business records. What is the most appropriate choice?",
+    "options": [
+      "AWS hardware disposal",
+      "AWS physical data center controls",
+      "Customer data access controls",
+      "AWS hypervisor patching"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Customers remain responsible for data permissions and classification."
+  },
+  {
+    "id": "CLF-204",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a developer needs EC2 to read S3 without storing permanent access keys. What is the most appropriate choice?",
+    "options": [
+      "Shared IAM user password",
+      "IAM role for EC2",
+      "Root access keys",
+      "Public S3 bucket"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An instance role provides temporary credentials through the instance profile."
+  },
+  {
+    "id": "CLF-205",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an auditor asks which principal changed a security group yesterday. What is the most appropriate choice?",
+    "options": [
+      "AWS CloudTrail",
+      "AWS Cost Explorer",
+      "Amazon CloudWatch metrics",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudTrail records supported API and account activity."
+  },
+  {
+    "id": "CLF-206",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-206: A company has two independent requirements: (1) a compliance team wants to evaluate whether resource configurations meet rules; (2) a company needs AWS compliance reports for an audit. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Artifact",
+      "AWS Config",
+      "Amazon SNS",
+      "AWS CloudTrail only",
+      "AWS Pricing Calculator"
+    ],
+    "explanation": "Config records configuration history and evaluates compliance rules. Artifact provides AWS compliance documents and agreements.",
+    "correctAnswers": [
+      0,
+      1
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-207",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs AWS compliance reports for an audit. What is the most appropriate choice?",
+    "options": [
+      "Amazon Macie",
+      "AWS Artifact",
+      "AWS KMS",
+      "AWS Shield"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Artifact provides AWS compliance documents and agreements."
+  },
+  {
+    "id": "CLF-208",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an organization wants centrally managed access to several AWS accounts for employees. What is the most appropriate choice?",
+    "options": [
+      "Amazon Cognito user pools",
+      "AWS WAF",
+      "Amazon SQS",
+      "IAM Identity Center"
+    ],
+    "correctAnswer": 3,
+    "explanation": "IAM Identity Center supports workforce SSO and account assignments."
+  },
+  {
+    "id": "CLF-209",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a service needs short-lived credentials to assume a role in another account. What is the most appropriate choice?",
+    "options": [
+      "Amazon CloudFront",
+      "AWS KMS",
+      "AWS STS",
+      "Amazon S3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "STS issues temporary credentials for role assumption."
+  },
+  {
+    "id": "CLF-210",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to limit user permissions to only required actions. What is the most appropriate choice?",
+    "options": [
+      "Public bucket policy",
+      "AdministratorAccess everywhere",
+      "Shared root user",
+      "Least privilege"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Least privilege minimizes unnecessary permissions."
+  },
+  {
+    "id": "CLF-211",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an organization wants account-wide permission guardrails across member accounts. What is the most appropriate choice?",
+    "options": [
+      "CloudWatch alarms",
+      "IAM group membership only",
+      "Service control policies",
+      "Route 53 policies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "SCPs set permission boundaries but do not grant permissions."
+  },
+  {
+    "id": "CLF-212",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs to group and govern multiple AWS accounts. What is the most appropriate choice?",
+    "options": [
+      "Amazon EBS",
+      "AWS Organizations",
+      "Amazon Inspector",
+      "AWS Glue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Organizations supports account grouping, governance and billing."
+  },
+  {
+    "id": "CLF-213",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to discover potentially malicious AWS API behavior. What is the most appropriate choice?",
+    "options": [
+      "AWS Config",
+      "Amazon Macie",
+      "AWS Budgets",
+      "Amazon GuardDuty"
+    ],
+    "correctAnswer": 3,
+    "explanation": "GuardDuty detects suspicious activity using threat intelligence and signals."
+  },
+  {
+    "id": "CLF-214",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-214: A company has two independent requirements: (1) a security team wants a consolidated view of findings from security tools; (2) a team needs to identify vulnerable packages in EC2 workloads. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS DataSync",
+      "Amazon EFS",
+      "Amazon Route 53",
+      "AWS Security Hub",
+      "Amazon Inspector"
+    ],
+    "explanation": "Security Hub centralizes findings from supported integrations. Inspector scans supported workloads for software vulnerabilities.",
+    "correctAnswers": [
+      3,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-215",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team needs to identify vulnerable packages in EC2 workloads. What is the most appropriate choice?",
+    "options": [
+      "Amazon Inspector",
+      "AWS WAF",
+      "AWS Artifact",
+      "Amazon Macie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Inspector scans supported workloads for software vulnerabilities."
+  },
+  {
+    "id": "CLF-216",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a privacy team wants to locate personal information in S3 objects. What is the most appropriate choice?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS Budgets",
+      "Amazon Macie",
+      "AWS Shield"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Macie discovers sensitive data in S3."
+  },
+  {
+    "id": "CLF-217",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application needs centrally controlled encryption keys. What is the most appropriate choice?",
+    "options": [
+      "Amazon Route 53",
+      "AWS KMS",
+      "AWS WAF",
+      "AWS Organizations"
+    ],
+    "correctAnswer": 1,
+    "explanation": "KMS manages cryptographic keys and usage permissions."
+  },
+  {
+    "id": "CLF-218",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application must securely store and rotate database credentials. What is the most appropriate choice?",
+    "options": [
+      "AWS Config",
+      "Amazon Athena",
+      "Amazon CloudFront",
+      "AWS Secrets Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Secrets Manager stores secrets and supports rotation."
+  },
+  {
+    "id": "CLF-219",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a website needs protection from common malicious HTTP request patterns. What is the most appropriate choice?",
+    "options": [
+      "AWS WAF",
+      "Amazon EBS",
+      "AWS Shield only",
+      "AWS CloudTrail"
+    ],
+    "correctAnswer": 0,
+    "explanation": "WAF filters HTTP(S) requests with rules and web ACLs."
+  },
+  {
+    "id": "CLF-220",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a public application needs DDoS protection. What is the most appropriate choice?",
+    "options": [
+      "AWS Glue",
+      "Amazon RDS",
+      "AWS Shield",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Shield provides protection against distributed denial-of-service attacks."
+  },
+  {
+    "id": "CLF-221",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company wants to prevent root account compromise. What is the most appropriate choice?",
+    "options": [
+      "MFA on root user",
+      "Shared root password",
+      "Disable audit logging",
+      "Root access keys in code"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Protect root with MFA and avoid routine use."
+  },
+  {
+    "id": "CLF-222",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-222: A company has two independent requirements: (1) an administrator wants to share a permission set with several IAM users; (2) a security team needs to find resources shared with external principals. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "VPC subnet",
+      "S3 lifecycle rule",
+      "Security group",
+      "IAM group",
+      "IAM Access Analyzer"
+    ],
+    "explanation": "IAM groups simplify assigning permissions to IAM users. Access Analyzer identifies external or public access paths for supported resources.",
+    "correctAnswers": [
+      3,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-223",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a security team needs to find resources shared with external principals. What is the most appropriate choice?",
+    "options": [
+      "Amazon SQS",
+      "AWS Cost Explorer",
+      "AWS Pricing Calculator",
+      "IAM Access Analyzer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Access Analyzer identifies external or public access paths for supported resources."
+  },
+  {
+    "id": "CLF-224",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an organization needs to manage firewall rules across many accounts. What is the most appropriate choice?",
+    "options": [
+      "Amazon Athena",
+      "AWS Artifact",
+      "AWS Glue",
+      "AWS Firewall Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Firewall Manager centrally manages supported security policies."
+  },
+  {
+    "id": "CLF-225",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a developer wants an HTTPS certificate for an Application Load Balancer. What is the most appropriate choice?",
+    "options": [
+      "Amazon SQS",
+      "AWS Budgets",
+      "AWS Config",
+      "AWS Certificate Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ACM provisions and manages supported TLS certificates."
+  },
+  {
+    "id": "CLF-226",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs to verify who can access a specific S3 bucket. What is the most appropriate choice?",
+    "options": [
+      "S3 bucket policy and IAM evaluation",
+      "Cost allocation tags",
+      "S3 lifecycle expiration",
+      "EC2 placement group"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Resource and identity policies participate in access decisions."
+  },
+  {
+    "id": "CLF-227",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a security officer wants to restrict inbound EC2 traffic at the instance level. What is the most appropriate choice?",
+    "options": [
+      "AWS Artifact",
+      "AWS Budgets",
+      "Cost Explorer",
+      "Security groups"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Security groups are stateful virtual firewalls for network interfaces."
+  },
+  {
+    "id": "CLF-228",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a network administrator needs stateless subnet-level traffic controls. What is the most appropriate choice?",
+    "options": [
+      "Security groups",
+      "Network ACLs",
+      "S3 bucket policies",
+      "IAM groups"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Network ACLs are stateless and operate at subnet boundaries."
+  },
+  {
+    "id": "CLF-229",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to encrypt connections between users and a web application. What is the most appropriate choice?",
+    "options": [
+      "Spot pricing",
+      "S3 lifecycle rules",
+      "TLS/HTTPS",
+      "CloudWatch dashboards"
+    ],
+    "correctAnswer": 2,
+    "explanation": "TLS encrypts data in transit."
+  },
+  {
+    "id": "CLF-230",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-230: A company has two independent requirements: (1) a team wants to encrypt stored EBS volume data; (2) an auditor wants evidence collection for compliance assessments. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "EC2 Auto Scaling",
+      "AWS Audit Manager",
+      "SNS topics",
+      "EBS encryption",
+      "Route 53 routing"
+    ],
+    "explanation": "EBS encryption protects volume data at rest. Audit Manager helps collect and organize evidence for audits.",
+    "correctAnswers": [
+      1,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-231",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an auditor wants evidence collection for compliance assessments. What is the most appropriate choice?",
+    "options": [
+      "Amazon GuardDuty",
+      "Amazon CloudFront",
+      "AWS Audit Manager",
+      "AWS Shield"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Audit Manager helps collect and organize evidence for audits."
+  },
+  {
+    "id": "CLF-232",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a business wants customer sign-up and login for a mobile app. What is the most appropriate choice?",
+    "options": [
+      "Amazon Cognito",
+      "AWS STS alone",
+      "IAM Identity Center for workforce",
+      "AWS Organizations"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cognito provides customer-facing application identity features."
+  },
+  {
+    "id": "CLF-233",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants to investigate relationships surrounding security findings. What is the most appropriate choice?",
+    "options": [
+      "Amazon Detective",
+      "Amazon Route 53",
+      "AWS Budgets",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Detective helps investigate suspicious activity and related entities."
+  },
+  {
+    "id": "CLF-234",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a compliance manager needs a centrally governed multi-account landing zone. What is the most appropriate choice?",
+    "options": [
+      "Amazon SES",
+      "AWS Lambda",
+      "AWS Control Tower",
+      "Amazon CloudFront"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Control Tower helps establish and govern a landing zone."
+  },
+  {
+    "id": "CLF-235",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a service must use cryptographic hardware dedicated to the customer. What is the most appropriate choice?",
+    "options": [
+      "AWS CloudHSM",
+      "Amazon SQS",
+      "AWS WAF",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudHSM provides dedicated HSMs under customer control."
+  },
+  {
+    "id": "CLF-236",
+    "domain": "Security and Compliance",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a company needs to protect the physical facilities hosting AWS hardware?",
+    "options": [
+      "AWS responsibility for security of the cloud",
+      "Customer application patching",
+      "Customer IAM policy",
+      "Customer data classification"
+    ],
+    "correctAnswer": 0,
+    "explanation": "AWS secures physical data centers and underlying cloud infrastructure."
+  },
+  {
+    "id": "CLF-237",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: an EC2 team needs to install operating system security patches?",
+    "options": [
+      "Amazon Route 53",
+      "AWS physical security team",
+      "Customer responsibility for EC2 guest OS",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 2,
+    "explanation": "EC2 customers manage guest OS updates and application security."
+  },
+  {
+    "id": "CLF-238",
+    "domain": "Security and Compliance",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-238: A company has two independent requirements: (1) an RDS customer needs to manage who can read business records; (2) a developer needs EC2 to read S3 without storing permanent access keys. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS physical data center controls",
+      "Customer data access controls",
+      "IAM role for EC2",
+      "AWS hardware disposal",
+      "AWS hypervisor patching"
+    ],
+    "explanation": "Customers remain responsible for data permissions and classification. An instance role provides temporary credentials through the instance profile.",
+    "correctAnswers": [
+      1,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-239",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a developer needs EC2 to read S3 without storing permanent access keys?",
+    "options": [
+      "Public S3 bucket",
+      "IAM role for EC2",
+      "Root access keys",
+      "Shared IAM user password"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An instance role provides temporary credentials through the instance profile."
+  },
+  {
+    "id": "CLF-240",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: an auditor asks which principal changed a security group yesterday?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS Budgets",
+      "Amazon CloudWatch metrics",
+      "AWS CloudTrail"
+    ],
+    "correctAnswer": 3,
+    "explanation": "CloudTrail records supported API and account activity."
+  },
+  {
+    "id": "CLF-241",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a compliance team wants to evaluate whether resource configurations meet rules?",
+    "options": [
+      "Amazon SNS",
+      "AWS Config",
+      "AWS CloudTrail only",
+      "AWS Pricing Calculator"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Config records configuration history and evaluates compliance rules."
+  },
+  {
+    "id": "CLF-242",
+    "domain": "Security and Compliance",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Which approach should be recommended when the following business need arises: a company needs AWS compliance reports for an audit?",
+    "options": [
+      "Amazon Macie",
+      "AWS KMS",
+      "AWS Shield",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Artifact provides AWS compliance documents and agreements."
+  },
+  {
+    "id": "CLF-243",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-243: A company has two independent requirements: (1) a website needs virtual machines with control over the guest operating system; (2) a file upload should trigger a short event-driven function. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon Athena",
+      "AWS Lambda",
+      "Amazon EC2",
+      "AWS Billing Conductor",
+      "Amazon S3"
+    ],
+    "explanation": "EC2 provides resizable virtual servers. Lambda runs event-driven code without server administration.",
+    "correctAnswers": [
+      1,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-244",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A file upload should trigger a short event-driven function. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EFS",
+      "AWS Lambda",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lambda runs event-driven code without server administration."
+  },
+  {
+    "id": "CLF-245",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A container team already uses Kubernetes manifests. Which option best addresses this requirement?",
+    "options": [
+      "Amazon ECS",
+      "Amazon RDS",
+      "AWS Elastic Beanstalk",
+      "Amazon EKS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "EKS manages Kubernetes control plane capabilities."
+  },
+  {
+    "id": "CLF-246",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team wants AWS-native container orchestration. Which option best addresses this requirement?",
+    "options": [
+      "AWS KMS",
+      "Amazon EKS",
+      "Amazon S3",
+      "Amazon ECS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ECS orchestrates container workloads using AWS tooling."
+  },
+  {
+    "id": "CLF-247",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A container team does not want to manage EC2 worker nodes. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EBS",
+      "AWS Artifact",
+      "AWS CloudTrail",
+      "AWS Fargate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Fargate runs supported containers without managing hosts."
+  },
+  {
+    "id": "CLF-248",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A web tier must automatically add instances when traffic increases. Which option best addresses this requirement?",
+    "options": [
+      "AWS Artifact",
+      "EC2 Auto Scaling",
+      "AWS Config",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EC2 Auto Scaling adjusts instance count based on demand and policies."
+  },
+  {
+    "id": "CLF-249",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A service needs to spread incoming traffic across healthy web servers. Which option best addresses this requirement?",
+    "options": [
+      "Elastic Load Balancing",
+      "Amazon SQS",
+      "AWS Budgets",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Load balancers distribute requests to healthy targets."
+  },
+  {
+    "id": "CLF-250",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team needs to deploy application code with automated environment provisioning. Which option best addresses this requirement?",
+    "options": [
+      "AWS Elastic Beanstalk",
+      "Amazon Route 53",
+      "AWS Artifact",
+      "Amazon Macie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Beanstalk provisions and manages application environments."
+  },
+  {
+    "id": "CLF-251",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-251: A company has two independent requirements: (1) a company needs object storage for website assets; (2) an EC2 database needs a persistent attached block disk. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon EBS",
+      "Amazon S3",
+      "Amazon EFS",
+      "AWS Billing Conductor",
+      "Amazon RDS"
+    ],
+    "explanation": "S3 stores objects in buckets. EBS provides block volumes for EC2.",
+    "correctAnswers": [
+      0,
+      1
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-252",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An EC2 database needs a persistent attached block disk. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EFS",
+      "Amazon CloudFront",
+      "Amazon EBS",
+      "Amazon S3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "EBS provides block volumes for EC2."
+  },
+  {
+    "id": "CLF-253",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "Several Linux instances need a shared NFS file system. Which option best addresses this requirement?",
+    "options": [
+      "Amazon DynamoDB",
+      "Amazon EFS",
+      "Amazon EBS",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EFS is elastic shared file storage using NFS."
+  },
+  {
+    "id": "CLF-254",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "Windows applications require managed SMB file shares. Which option best addresses this requirement?",
+    "options": [
+      "Amazon FSx for Windows File Server",
+      "Amazon S3",
+      "Amazon DynamoDB",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "FSx for Windows File Server provides managed Windows file shares."
+  },
+  {
+    "id": "CLF-255",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "Rarely accessed compliance archives must be retained for years. Which option best addresses this requirement?",
+    "options": [
+      "EBS gp3",
+      "S3 Standard",
+      "S3 Glacier Deep Archive",
+      "EFS Standard"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Deep Archive targets long-term infrequent archival retrieval."
+  },
+  {
+    "id": "CLF-256",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A business needs a managed PostgreSQL database. Which option best addresses this requirement?",
+    "options": [
+      "Amazon S3",
+      "Amazon RDS",
+      "Amazon CloudFront",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RDS manages supported relational engines."
+  },
+  {
+    "id": "CLF-257",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company wants MySQL-compatible relational performance with an AWS-built engine. Which option best addresses this requirement?",
+    "options": [
+      "Amazon ElastiCache",
+      "Amazon Neptune",
+      "Amazon DynamoDB",
+      "Amazon Aurora"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Aurora is an AWS-built relational database compatible with MySQL and PostgreSQL."
+  },
+  {
+    "id": "CLF-258",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A shopping cart needs low-latency key-value lookups at scale. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Redshift",
+      "Amazon DynamoDB",
+      "Amazon EFS",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 1,
+    "explanation": "DynamoDB provides managed NoSQL key-value and document access."
+  },
+  {
+    "id": "CLF-259",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-259: A company has two independent requirements: (1) a finance team needs a SQL analytics data warehouse; (2) an application wants to cache popular database results in memory. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon SQS",
+      "Amazon EBS",
+      "Amazon Redshift",
+      "Amazon ElastiCache",
+      "Amazon RDS for OLTP"
+    ],
+    "explanation": "Redshift is designed for analytical warehousing. ElastiCache supports managed in-memory caching.",
+    "correctAnswers": [
+      2,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-260",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An application wants to cache popular database results in memory. Which option best addresses this requirement?",
+    "options": [
+      "AWS Config",
+      "Amazon ElastiCache",
+      "AWS CloudTrail",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "ElastiCache supports managed in-memory caching."
+  },
+  {
+    "id": "CLF-261",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An organization needs a private network for cloud resources. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Textract",
+      "AWS Glue",
+      "Amazon SNS",
+      "Amazon VPC"
+    ],
+    "correctAnswer": 3,
+    "explanation": "VPC provides logically isolated networking."
+  },
+  {
+    "id": "CLF-262",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A business wants to route domain names to application endpoints. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EBS",
+      "Amazon DynamoDB",
+      "Amazon Route 53",
+      "AWS KMS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Route 53 provides managed DNS and routing."
+  },
+  {
+    "id": "CLF-263",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A global media site needs low-latency cached content delivery. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EBS",
+      "Amazon CloudFront",
+      "Amazon RDS",
+      "AWS Config"
+    ],
+    "correctAnswer": 1,
+    "explanation": "CloudFront delivers content through edge locations."
+  },
+  {
+    "id": "CLF-264",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A company wants dedicated connectivity from its data center to AWS. Which option best addresses this requirement?",
+    "options": [
+      "AWS Direct Connect",
+      "AWS Site-to-Site VPN",
+      "Amazon SQS",
+      "Amazon CloudWatch"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Direct Connect provides dedicated network connectivity."
+  },
+  {
+    "id": "CLF-265",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A branch office needs an encrypted tunnel over the internet. Which option best addresses this requirement?",
+    "options": [
+      "Amazon S3",
+      "AWS Site-to-Site VPN",
+      "AWS Direct Connect alone",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Site-to-Site VPN provides encrypted IPsec tunnels."
+  },
+  {
+    "id": "CLF-266",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A large enterprise needs a central network hub for many VPCs. Which option best addresses this requirement?",
+    "options": [
+      "AWS Transit Gateway",
+      "AWS KMS",
+      "Amazon Route 53",
+      "VPC peering mesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Transit Gateway centrally connects supported networks."
+  },
+  {
+    "id": "CLF-267",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-267: A company has two independent requirements: (1) a team wants alarms based on EC2 CPU metrics; (2) a team needs repeatable infrastructure defined in templates. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS CloudFormation",
+      "AWS Budgets",
+      "AWS Artifact",
+      "Amazon CloudWatch",
+      "AWS CloudTrail"
+    ],
+    "explanation": "CloudWatch provides metrics, logs and alarms. CloudFormation provisions resources from templates.",
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-268",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team needs repeatable infrastructure defined in templates. Which option best addresses this requirement?",
+    "options": [
+      "AWS CloudFormation",
+      "Amazon Inspector",
+      "AWS Shield",
+      "Amazon Macie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudFormation provisions resources from templates."
+  },
+  {
+    "id": "CLF-269",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company needs fleet-wide server patching and remote commands. Which option best addresses this requirement?",
+    "options": [
+      "AWS Budgets",
+      "Amazon Route 53",
+      "AWS Artifact",
+      "AWS Systems Manager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Systems Manager provides operational management tools."
+  },
+  {
+    "id": "CLF-270",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An administrator wants centralized scheduled backups. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Athena",
+      "AWS Backup",
+      "AWS WAF",
+      "Amazon SNS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "AWS Backup centrally manages supported backups and retention."
+  },
+  {
+    "id": "CLF-271",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A data analyst needs SQL queries directly over S3 files. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EBS",
+      "Amazon RDS",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Athena queries S3 data using SQL."
+  },
+  {
+    "id": "CLF-272",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team needs serverless ETL and a data catalog. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EBS",
+      "AWS Shield",
+      "AWS Glue",
+      "AWS WAF"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glue supports data integration, ETL and metadata catalogs."
+  },
+  {
+    "id": "CLF-273",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team must process a continuous stream of click events. Which option best addresses this requirement?",
+    "options": [
+      "Amazon S3 Glacier",
+      "AWS Artifact",
+      "Amazon Kinesis",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kinesis supports streaming data ingestion and processing."
+  },
+  {
+    "id": "CLF-274",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "Executives need interactive business intelligence dashboards. Which option best addresses this requirement?",
+    "options": [
+      "Amazon EBS",
+      "AWS KMS",
+      "Amazon QuickSight",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 2,
+    "explanation": "QuickSight provides business intelligence visualization."
+  },
+  {
+    "id": "CLF-275",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-275: A company has two independent requirements: (1) a developer wants to build an application using foundation models; (2) an application needs to identify objects in uploaded photographs. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon EBS",
+      "Amazon Bedrock",
+      "Amazon Rekognition",
+      "AWS CloudTrail",
+      "Amazon Textract"
+    ],
+    "explanation": "Bedrock provides access to foundation models for generative AI. Rekognition analyzes images and video.",
+    "correctAnswers": [
+      1,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-276",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An application needs to identify objects in uploaded photographs. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Polly",
+      "AWS Glue",
+      "Amazon Transcribe",
+      "Amazon Rekognition"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rekognition analyzes images and video."
+  },
+  {
+    "id": "CLF-277",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An accounts team wants to extract fields from scanned invoices. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Textract",
+      "AWS Shield",
+      "Amazon Translate",
+      "Amazon CloudFront"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Textract extracts text, forms and tables from documents."
+  },
+  {
+    "id": "CLF-278",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A data science team needs to train and deploy ML models. Which option best addresses this requirement?",
+    "options": [
+      "Amazon SQS",
+      "Amazon Route 53",
+      "AWS WAF",
+      "Amazon SageMaker AI"
+    ],
+    "correctAnswer": 3,
+    "explanation": "SageMaker AI supports ML model development and deployment."
+  },
+  {
+    "id": "CLF-279",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company needs to replicate an on-premises database to AWS. Which option best addresses this requirement?",
+    "options": [
+      "AWS Database Migration Service",
+      "AWS WAF",
+      "AWS CloudFront",
+      "Amazon SNS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DMS supports full loads and ongoing change replication."
+  },
+  {
+    "id": "CLF-280",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A business needs to transfer very large datasets with physical devices. Which option best addresses this requirement?",
+    "options": [
+      "AWS Lambda",
+      "AWS Snow Family",
+      "Amazon Route 53",
+      "AWS Config"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Snow devices support offline or edge data transfer workflows."
+  },
+  {
+    "id": "CLF-281",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A team needs automated transfers between on-premises storage and S3. Which option best addresses this requirement?",
+    "options": [
+      "AWS DataSync",
+      "Amazon SES",
+      "AWS Artifact",
+      "Amazon Inspector"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DataSync automates data movement between supported storage locations."
+  },
+  {
+    "id": "CLF-282",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An on-premises backup application needs cloud-backed tape storage. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Macie",
+      "Amazon Athena",
+      "AWS Storage Gateway",
+      "AWS Config"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Storage Gateway provides hybrid storage interfaces including tape."
+  },
+  {
+    "id": "CLF-283",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-283: A company has two independent requirements: (1) a retailer needs messages queued for asynchronous order processing; (2) a team wants to fan out one event to multiple subscribers. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon SNS",
+      "Amazon Route 53",
+      "Amazon EBS",
+      "Amazon SQS",
+      "AWS Billing Conductor"
+    ],
+    "explanation": "SQS queues messages for consumers. SNS publishes messages to multiple subscribers.",
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-284",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team wants to fan out one event to multiple subscribers. Which option best addresses this requirement?",
+    "options": [
+      "Amazon SQS alone",
+      "Amazon RDS",
+      "Amazon EBS",
+      "Amazon SNS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "SNS publishes messages to multiple subscribers."
+  },
+  {
+    "id": "CLF-285",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A workflow requires sequential steps, retries, and error handling. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "AWS Budgets",
+      "Amazon EBS",
+      "AWS Step Functions"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Step Functions orchestrates multi-step workflows."
+  },
+  {
+    "id": "CLF-286",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team needs to route events based on rules to different targets. Which option best addresses this requirement?",
+    "options": [
+      "Amazon S3 Glacier",
+      "Amazon EventBridge",
+      "Amazon EBS",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EventBridge routes events through rules and event buses."
+  },
+  {
+    "id": "CLF-287",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company needs a managed public API front door for Lambda. Which option best addresses this requirement?",
+    "options": [
+      "Amazon API Gateway",
+      "AWS Config",
+      "Amazon Macie",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "API Gateway creates and manages APIs."
+  },
+  {
+    "id": "CLF-288",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An application needs to track requests across microservices. Which option best addresses this requirement?",
+    "options": [
+      "Amazon S3 Glacier",
+      "AWS X-Ray",
+      "AWS Budgets",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 1,
+    "explanation": "X-Ray provides distributed request tracing."
+  },
+  {
+    "id": "CLF-289",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A business wants global static IP entry points and optimal regional routing. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Athena",
+      "AWS Config",
+      "Amazon EFS",
+      "AWS Global Accelerator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Global Accelerator routes traffic over the AWS global network."
+  },
+  {
+    "id": "CLF-290",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company wants private access to supported services without traversing the public internet. Which option best addresses this requirement?",
+    "options": [
+      "AWS PrivateLink",
+      "Internet gateway",
+      "Amazon CloudFront",
+      "Amazon SNS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "PrivateLink enables private connectivity through interface endpoints."
+  },
+  {
+    "id": "CLF-291",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-291: A company has two independent requirements: (1) a business wants managed batch compute jobs at scale; (2) a website needs virtual machines with control over the guest operating system. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Artifact",
+      "AWS WAF",
+      "Amazon EC2",
+      "Amazon Route 53",
+      "AWS Batch"
+    ],
+    "explanation": "Batch schedules and executes batch jobs. EC2 provides resizable virtual servers.",
+    "correctAnswers": [
+      2,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-292",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a website needs virtual machines with control over the guest operating system. What is the most appropriate choice?",
+    "options": [
+      "AWS Lambda",
+      "Amazon Athena",
+      "Amazon S3",
+      "Amazon EC2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "EC2 provides resizable virtual servers."
+  },
+  {
+    "id": "CLF-293",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a file upload should trigger a short event-driven function. What is the most appropriate choice?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EFS",
+      "Amazon EBS",
+      "AWS Lambda"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lambda runs event-driven code without server administration."
+  },
+  {
+    "id": "CLF-294",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a container team already uses Kubernetes manifests. What is the most appropriate choice?",
+    "options": [
+      "Amazon EKS",
+      "Amazon ECS",
+      "AWS Elastic Beanstalk",
+      "Amazon RDS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EKS manages Kubernetes control plane capabilities."
+  },
+  {
+    "id": "CLF-295",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants AWS-native container orchestration. What is the most appropriate choice?",
+    "options": [
+      "AWS KMS",
+      "Amazon EKS",
+      "Amazon ECS",
+      "Amazon S3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ECS orchestrates container workloads using AWS tooling."
+  },
+  {
+    "id": "CLF-296",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a container team does not want to manage EC2 worker nodes. What is the most appropriate choice?",
+    "options": [
+      "AWS Fargate",
+      "AWS Artifact",
+      "AWS CloudTrail",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Fargate runs supported containers without managing hosts."
+  },
+  {
+    "id": "CLF-297",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a web tier must automatically add instances when traffic increases. What is the most appropriate choice?",
+    "options": [
+      "AWS Config",
+      "EC2 Auto Scaling",
+      "AWS Artifact",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EC2 Auto Scaling adjusts instance count based on demand and policies."
+  },
+  {
+    "id": "CLF-298",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a service needs to spread incoming traffic across healthy web servers. What is the most appropriate choice?",
+    "options": [
+      "Amazon S3 Glacier",
+      "Amazon SQS",
+      "Elastic Load Balancing",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Load balancers distribute requests to healthy targets."
+  },
+  {
+    "id": "CLF-299",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-299: A company has two independent requirements: (1) a team needs to deploy application code with automated environment provisioning; (2) a company needs object storage for website assets. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Elastic Beanstalk",
+      "AWS Artifact",
+      "Amazon S3",
+      "Amazon Route 53",
+      "Amazon Macie"
+    ],
+    "explanation": "Beanstalk provisions and manages application environments. S3 stores objects in buckets.",
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-300",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs object storage for website assets. What is the most appropriate choice?",
+    "options": [
+      "Amazon S3",
+      "Amazon EFS",
+      "Amazon EBS",
+      "Amazon RDS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "S3 stores objects in buckets."
+  },
+  {
+    "id": "CLF-301",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an EC2 database needs a persistent attached block disk. What is the most appropriate choice?",
+    "options": [
+      "Amazon S3",
+      "Amazon EFS",
+      "Amazon CloudFront",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 3,
+    "explanation": "EBS provides block volumes for EC2."
+  },
+  {
+    "id": "CLF-302",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: several Linux instances need a shared NFS file system. What is the most appropriate choice?",
+    "options": [
+      "Amazon S3 Glacier",
+      "Amazon EFS",
+      "Amazon DynamoDB",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "EFS is elastic shared file storage using NFS."
+  },
+  {
+    "id": "CLF-303",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: windows applications require managed SMB file shares. What is the most appropriate choice?",
+    "options": [
+      "Amazon EBS",
+      "Amazon S3",
+      "Amazon FSx for Windows File Server",
+      "Amazon DynamoDB"
+    ],
+    "correctAnswer": 2,
+    "explanation": "FSx for Windows File Server provides managed Windows file shares."
+  },
+  {
+    "id": "CLF-304",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: rarely accessed compliance archives must be retained for years. What is the most appropriate choice?",
+    "options": [
+      "EFS Standard",
+      "S3 Glacier Deep Archive",
+      "S3 Standard",
+      "EBS gp3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Deep Archive targets long-term infrequent archival retrieval."
+  },
+  {
+    "id": "CLF-305",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a business needs a managed PostgreSQL database. What is the most appropriate choice?",
+    "options": [
+      "Amazon RDS",
+      "Amazon S3",
+      "Amazon CloudFront",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RDS manages supported relational engines."
+  },
+  {
+    "id": "CLF-306",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company wants MySQL-compatible relational performance with an AWS-built engine. What is the most appropriate choice?",
+    "options": [
+      "Amazon Neptune",
+      "Amazon DynamoDB",
+      "Amazon Aurora",
+      "Amazon ElastiCache"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Aurora is an AWS-built relational database compatible with MySQL and PostgreSQL."
+  },
+  {
+    "id": "CLF-307",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-307: A company has two independent requirements: (1) a shopping cart needs low-latency key-value lookups at scale; (2) a finance team needs a SQL analytics data warehouse. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon Redshift",
+      "Amazon EFS",
+      "Amazon DynamoDB",
+      "Amazon Athena",
+      "AWS Billing Conductor"
+    ],
+    "explanation": "DynamoDB provides managed NoSQL key-value and document access. Redshift is designed for analytical warehousing.",
+    "correctAnswers": [
+      0,
+      2
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-308",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a finance team needs a SQL analytics data warehouse. What is the most appropriate choice?",
+    "options": [
+      "Amazon SQS",
+      "Amazon EBS",
+      "Amazon RDS for OLTP",
+      "Amazon Redshift"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Redshift is designed for analytical warehousing."
+  },
+  {
+    "id": "CLF-309",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application wants to cache popular database results in memory. What is the most appropriate choice?",
+    "options": [
+      "Amazon ElastiCache",
+      "AWS Config",
+      "AWS CloudTrail",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 0,
+    "explanation": "ElastiCache supports managed in-memory caching."
+  },
+  {
+    "id": "CLF-310",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an organization needs a private network for cloud resources. What is the most appropriate choice?",
+    "options": [
+      "Amazon SNS",
+      "Amazon VPC",
+      "Amazon Textract",
+      "AWS Glue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "VPC provides logically isolated networking."
+  },
+  {
+    "id": "CLF-311",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a business wants to route domain names to application endpoints. What is the most appropriate choice?",
+    "options": [
+      "AWS KMS",
+      "Amazon DynamoDB",
+      "Amazon Route 53",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Route 53 provides managed DNS and routing."
+  },
+  {
+    "id": "CLF-312",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a global media site needs low-latency cached content delivery. What is the most appropriate choice?",
+    "options": [
+      "Amazon EBS",
+      "Amazon CloudFront",
+      "AWS Config",
+      "Amazon RDS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "CloudFront delivers content through edge locations."
+  },
+  {
+    "id": "CLF-313",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company wants dedicated connectivity from its data center to AWS. What is the most appropriate choice?",
+    "options": [
+      "AWS Direct Connect",
+      "AWS Site-to-Site VPN",
+      "Amazon CloudWatch",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Direct Connect provides dedicated network connectivity."
+  },
+  {
+    "id": "CLF-314",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a branch office needs an encrypted tunnel over the internet. What is the most appropriate choice?",
+    "options": [
+      "Amazon S3",
+      "Amazon Athena",
+      "AWS Site-to-Site VPN",
+      "AWS Direct Connect alone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Site-to-Site VPN provides encrypted IPsec tunnels."
+  },
+  {
+    "id": "CLF-315",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-315: A company has two independent requirements: (1) a large enterprise needs a central network hub for many VPCs; (2) a team wants alarms based on EC2 CPU metrics. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Transit Gateway",
+      "Amazon Route 53",
+      "VPC peering mesh",
+      "AWS KMS",
+      "Amazon CloudWatch"
+    ],
+    "explanation": "Transit Gateway centrally connects supported networks. CloudWatch provides metrics, logs and alarms.",
+    "correctAnswers": [
+      0,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-316",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants alarms based on EC2 CPU metrics. What is the most appropriate choice?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS CloudTrail",
+      "AWS Budgets",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudWatch provides metrics, logs and alarms."
+  },
+  {
+    "id": "CLF-317",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team needs repeatable infrastructure defined in templates. What is the most appropriate choice?",
+    "options": [
+      "AWS CloudFormation",
+      "AWS Shield",
+      "Amazon Macie",
+      "Amazon Inspector"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CloudFormation provisions resources from templates."
+  },
+  {
+    "id": "CLF-318",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs fleet-wide server patching and remote commands. What is the most appropriate choice?",
+    "options": [
+      "AWS Budgets",
+      "Amazon Route 53",
+      "AWS Systems Manager",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Systems Manager provides operational management tools."
+  },
+  {
+    "id": "CLF-319",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an administrator wants centralized scheduled backups. What is the most appropriate choice?",
+    "options": [
+      "Amazon SNS",
+      "AWS Backup",
+      "AWS WAF",
+      "Amazon Athena"
+    ],
+    "correctAnswer": 1,
+    "explanation": "AWS Backup centrally manages supported backups and retention."
+  },
+  {
+    "id": "CLF-320",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a data analyst needs SQL queries directly over S3 files. What is the most appropriate choice?",
+    "options": [
+      "Amazon EBS",
+      "Amazon Athena",
+      "Amazon RDS",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Athena queries S3 data using SQL."
+  },
+  {
+    "id": "CLF-321",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team needs serverless ETL and a data catalog. What is the most appropriate choice?",
+    "options": [
+      "AWS WAF",
+      "Amazon EBS",
+      "AWS Glue",
+      "AWS Shield"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glue supports data integration, ETL and metadata catalogs."
+  },
+  {
+    "id": "CLF-322",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team must process a continuous stream of click events. What is the most appropriate choice?",
+    "options": [
+      "AWS Artifact",
+      "Amazon EBS",
+      "Amazon Kinesis",
+      "Amazon S3 Glacier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kinesis supports streaming data ingestion and processing."
+  },
+  {
+    "id": "CLF-323",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-323: A company has two independent requirements: (1) executives need interactive business intelligence dashboards; (2) a developer wants to build an application using foundation models. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Amazon EBS",
+      "AWS KMS",
+      "Amazon Bedrock",
+      "Amazon QuickSight",
+      "Amazon Route 53"
+    ],
+    "explanation": "QuickSight provides business intelligence visualization. Bedrock provides access to foundation models for generative AI.",
+    "correctAnswers": [
+      2,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-324",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a developer wants to build an application using foundation models. What is the most appropriate choice?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon Textract",
+      "Amazon Bedrock",
+      "Amazon EBS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bedrock provides access to foundation models for generative AI."
+  },
+  {
+    "id": "CLF-325",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an application needs to identify objects in uploaded photographs. What is the most appropriate choice?",
+    "options": [
+      "AWS Glue",
+      "Amazon Polly",
+      "Amazon Transcribe",
+      "Amazon Rekognition"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rekognition analyzes images and video."
+  },
+  {
+    "id": "CLF-326",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an accounts team wants to extract fields from scanned invoices. What is the most appropriate choice?",
+    "options": [
+      "Amazon CloudFront",
+      "Amazon Textract",
+      "AWS Shield",
+      "Amazon Translate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Textract extracts text, forms and tables from documents."
+  },
+  {
+    "id": "CLF-327",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a data science team needs to train and deploy ML models. What is the most appropriate choice?",
+    "options": [
+      "AWS WAF",
+      "Amazon SageMaker AI",
+      "Amazon Route 53",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SageMaker AI supports ML model development and deployment."
+  },
+  {
+    "id": "CLF-328",
+    "domain": "Cloud Technology and Services",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a company needs to replicate an on-premises database to AWS. What is the most appropriate choice?",
+    "options": [
+      "Amazon SNS",
+      "AWS Database Migration Service",
+      "AWS WAF",
+      "AWS CloudFront"
+    ],
+    "correctAnswer": 1,
+    "explanation": "DMS supports full loads and ongoing change replication."
+  },
+  {
+    "id": "CLF-329",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "multiple",
+    "question": "Case CLF-329: A company has two independent requirements: (1) a project manager needs to estimate AWS costs before deployment; (2) a finance analyst wants to chart past AWS spending by service. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS Shield",
+      "Amazon Macie",
+      "AWS Cost Explorer",
+      "AWS CloudTrail"
+    ],
+    "explanation": "Pricing Calculator models expected workload costs. Cost Explorer analyzes costs, usage and forecasts.",
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-330",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A finance analyst wants to chart past AWS spending by service. Which option best addresses this requirement?",
+    "options": [
+      "Amazon GuardDuty",
+      "Amazon Route 53",
+      "AWS Cost Explorer",
+      "AWS Config"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cost Explorer analyzes costs, usage and forecasts."
+  },
+  {
+    "id": "CLF-331",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A team wants email alerts before exceeding a monthly spend threshold. Which option best addresses this requirement?",
+    "options": [
+      "AWS KMS",
+      "Amazon Athena",
+      "AWS Budgets",
+      "AWS WAF"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Budgets tracks cost or usage against thresholds."
+  },
+  {
+    "id": "CLF-332",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An accountant needs detailed billing line items for custom analysis. Which option best addresses this requirement?",
+    "options": [
+      "Amazon Route 53",
+      "Amazon EFS",
+      "AWS Cost and Usage Report",
+      "AWS Shield"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cost and Usage Reports provide granular billing data."
+  },
+  {
+    "id": "CLF-333",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A developer wants usage within eligible no-charge allowances. Which option best addresses this requirement?",
+    "options": [
+      "All outbound data free",
+      "Unlimited free production capacity",
+      "AWS Free Tier",
+      "Enterprise Support included"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Free Tier offers eligible usage subject to current conditions and limits."
+  },
+  {
+    "id": "CLF-334",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A workload is unpredictable and needs no usage commitment. Which option best addresses this requirement?",
+    "options": [
+      "Reserved Instances",
+      "Dedicated Hosts only",
+      "On-Demand Instances",
+      "Savings Plans"
+    ],
+    "correctAnswer": 2,
+    "explanation": "On-Demand pricing provides flexibility without long-term commitment."
+  },
+  {
+    "id": "CLF-335",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A fault-tolerant batch workload can tolerate EC2 interruption. Which option best addresses this requirement?",
+    "options": [
+      "Spot Instances",
+      "Dedicated Hosts only",
+      "On-Demand only",
+      "Reserved Instances only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Spot offers discounted spare EC2 capacity subject to interruption."
+  },
+  {
+    "id": "CLF-336",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A steady compute workload can commit to a usage amount over time. Which option best addresses this requirement?",
+    "options": [
+      "AWS Marketplace",
+      "Spot Instances only",
+      "Savings Plans",
+      "AWS Free Tier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Savings Plans provide discounts for qualifying usage commitments."
+  },
+  {
+    "id": "CLF-337",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-337: A company has two independent requirements: (1) a company wants a discount for eligible stable instance usage over a term; (2) a multi-account organization wants a combined AWS bill. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Consolidated billing",
+      "Reserved Instances",
+      "On-Demand only",
+      "Amazon Route 53",
+      "AWS Budgets"
+    ],
+    "explanation": "Reserved Instances offer pricing benefits for eligible committed usage. Organizations can consolidate billing across member accounts.",
+    "correctAnswers": [
+      0,
+      1
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-338",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A multi-account organization wants a combined AWS bill. Which option best addresses this requirement?",
+    "options": [
+      "Disable cost tracking",
+      "Public S3 access",
+      "Separate root credentials shared",
+      "Consolidated billing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Organizations can consolidate billing across member accounts."
+  },
+  {
+    "id": "CLF-339",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company needs to attribute spend to teams and projects. Which option best addresses this requirement?",
+    "options": [
+      "Route 53 health checks",
+      "EC2 user data",
+      "IAM password policy",
+      "Cost allocation tags"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Activated cost allocation tags help group costs."
+  },
+  {
+    "id": "CLF-340",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A company wants to understand unexpected spikes in spending. Which option best addresses this requirement?",
+    "options": [
+      "AWS Shield",
+      "Amazon GuardDuty",
+      "AWS CloudTrail",
+      "AWS Cost Anomaly Detection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cost Anomaly Detection identifies unusual cost patterns."
+  },
+  {
+    "id": "CLF-341",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An operations team wants AWS best-practice cost and quota recommendations. Which option best addresses this requirement?",
+    "options": [
+      "AWS Trusted Advisor",
+      "Amazon Polly",
+      "Amazon SQS",
+      "AWS Artifact"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Trusted Advisor provides checks and recommendations subject to plan coverage."
+  },
+  {
+    "id": "CLF-342",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A startup needs the support plan included without additional plan fees. Which option best addresses this requirement?",
+    "options": [
+      "Enterprise Support",
+      "Business Support+",
+      "Dedicated TAM",
+      "AWS Basic Support"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Basic Support is included for AWS customers."
+  },
+  {
+    "id": "CLF-343",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "A developer wants community answers about AWS services. Which option best addresses this requirement?",
+    "options": [
+      "AWS KMS",
+      "Amazon S3 Glacier",
+      "Amazon EBS",
+      "AWS re:Post"
+    ],
+    "correctAnswer": 3,
+    "explanation": "re:Post provides community questions and answers."
+  },
+  {
+    "id": "CLF-344",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team needs to see AWS service health events affecting its resources. Which option best addresses this requirement?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS WAF",
+      "AWS Health Dashboard",
+      "Amazon SQS"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Health Dashboard provides service events and account-specific information."
+  },
+  {
+    "id": "CLF-345",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "multiple",
+    "question": "Case CLF-345: A company has two independent requirements: (1) a company wants to buy third-party software integrated with AWS billing; (2) a company must budget for traffic leaving AWS to internet users. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Data transfer out charges",
+      "AWS Config",
+      "AWS Artifact",
+      "AWS Marketplace",
+      "AWS Shield"
+    ],
+    "explanation": "Marketplace offers third-party products and services. Outbound transfer may incur charges subject to pricing and allowances.",
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-346",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A company must budget for traffic leaving AWS to internet users. Which option best addresses this requirement?",
+    "options": [
+      "Data transfer out charges",
+      "IAM user creation fees",
+      "AWS documentation fees",
+      "Security group rule fees"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Outbound transfer may incur charges subject to pricing and allowances."
+  },
+  {
+    "id": "CLF-347",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "A team wants to compare EC2 costs across different instance sizes. Which option best addresses this requirement?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS IAM",
+      "AWS Shield",
+      "AWS CloudTrail"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pricing Calculator supports prospective cost comparisons."
+  },
+  {
+    "id": "CLF-348",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "A finance team wants cost forecasts based on prior usage. Which option best addresses this requirement?",
+    "options": [
+      "AWS Config rules",
+      "AWS KMS keys",
+      "AWS CloudTrail event history",
+      "AWS Cost Explorer forecasts"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cost Explorer can forecast future spend from usage trends."
+  },
+  {
+    "id": "CLF-349",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a project manager needs to estimate AWS costs before deployment. What is the most appropriate choice?",
+    "options": [
+      "Amazon Macie",
+      "AWS Shield",
+      "AWS CloudTrail",
+      "AWS Pricing Calculator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pricing Calculator models expected workload costs."
+  },
+  {
+    "id": "CLF-350",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Easy",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a finance analyst wants to chart past AWS spending by service. What is the most appropriate choice?",
+    "options": [
+      "AWS Config",
+      "AWS Cost Explorer",
+      "Amazon GuardDuty",
+      "Amazon Route 53"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cost Explorer analyzes costs, usage and forecasts."
+  },
+  {
+    "id": "CLF-351",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a team wants email alerts before exceeding a monthly spend threshold. What is the most appropriate choice?",
+    "options": [
+      "AWS WAF",
+      "AWS KMS",
+      "Amazon Athena",
+      "AWS Budgets"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Budgets tracks cost or usage against thresholds."
+  },
+  {
+    "id": "CLF-352",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: an accountant needs detailed billing line items for custom analysis. What is the most appropriate choice?",
+    "options": [
+      "AWS Cost and Usage Report",
+      "AWS Shield",
+      "Amazon Route 53",
+      "Amazon EFS"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cost and Usage Reports provide granular billing data."
+  },
+  {
+    "id": "CLF-353",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Hard",
+    "questionType": "multiple",
+    "question": "Case CLF-353: A company has two independent requirements: (1) a developer wants usage within eligible no-charge allowances; (2) a workload is unpredictable and needs no usage commitment. Which TWO choices correctly address these requirements? (Select TWO.)",
+    "options": [
+      "Enterprise Support included",
+      "All outbound data free",
+      "Unlimited free production capacity",
+      "AWS Free Tier",
+      "On-Demand Instances"
+    ],
+    "explanation": "Free Tier offers eligible usage subject to current conditions and limits. On-Demand pricing provides flexibility without long-term commitment.",
+    "correctAnswers": [
+      3,
+      4
+    ],
+    "selectCount": 2
+  },
+  {
+    "id": "CLF-354",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a workload is unpredictable and needs no usage commitment. What is the most appropriate choice?",
+    "options": [
+      "Savings Plans",
+      "Reserved Instances",
+      "Dedicated Hosts only",
+      "On-Demand Instances"
+    ],
+    "correctAnswer": 3,
+    "explanation": "On-Demand pricing provides flexibility without long-term commitment."
+  },
+  {
+    "id": "CLF-355",
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": "Medium",
+    "questionType": "single",
+    "question": "An AWS solutions discussion includes this requirement: a fault-tolerant batch workload can tolerate EC2 interruption. What is the most appropriate choice?",
+    "options": [
+      "Reserved Instances only",
+      "On-Demand only",
+      "Dedicated Hosts only",
+      "Spot Instances"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Spot offers discounted spare EC2 capacity subject to interruption."
+  }
+]
