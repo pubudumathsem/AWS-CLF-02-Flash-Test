@@ -1,0 +1,445 @@
+﻿"Service category","Flashcard"
+"","Amazon Athena.
+USE: Store files such as CSV, JSON or Parquet in S3; define or create a table that describes the data (often using AWS Glue Data Catalog); open Athena; choose the database/table; write and run SQL; review or export the results. Example: Query several months of application logs in S3 without loading them into a database.
+සිංහල: S3 තුළ ඇති දත්ත SQL භාවිතයෙන් විමසීමට serverless සේවාවකි. S3 දත්තවලට table එකක් සකසා Athena තුළ SQL query ධාවනය කර ප්‍රතිඵල බලයි.
+MEMORY TRICK: Athena = ask SQL questions of data in S3."
+"","Amazon EMR (Amazon Elastic MapReduce).
+USE: Choose the processing framework; create an EMR cluster or use a supported serverless option; provide data from S3 or other sources; submit Spark/Hadoop jobs; store results, commonly in S3; shut down resources when finished. Example: Process terabytes of clickstream data to calculate customer trends.
+සිංහල: ඉතා විශාල දත්ත Spark/Hadoop වැනි tools භාවිතයෙන් සැකසීමට උපකාරී වේ. Cluster එකක් හෝ serverless environment එකක් සකසා data සහ job එක ලබාදී ප්‍රතිඵල S3 වෙත සුරකියි.
+MEMORY TRICK: EMR = big-data engine room (Spark/Hadoop)."
+"","AWS Glue.
+USE: Point a Glue crawler at a data source; let it discover the schema and populate the Glue Data Catalog; create an ETL job; choose source, transformations and destination; run or schedule the job. Example: Clean raw sales CSV files in S3 and convert them to Parquet for analytics.
+සිංහල: විවිධ ස්ථානවල ඇති දත්ත සොයාගෙන, පිරිසිදු කර, වෙනස් කර වෙනත් ස්ථානයකට ගෙන යයි. Crawler එකෙන් schema සොයා ETL job එකක් සකසා schedule කළ හැක.
+MEMORY TRICK: Glue = sticks data sources together; ETL."
+"","Amazon Kinesis.
+USE: Send continuous events from applications, devices or logs to a Kinesis stream or delivery service; process the stream with a consumer or analytics application; optionally deliver data to S3, Redshift or other destinations. Example: Analyse website click events as visitors use the site.
+සිංහල: අඛණ්ඩව පැමිණෙන real-time data ප්‍රවාහ එකතු කර සැකසීමට භාවිතා කරයි. Application එකෙන් events stream එකට යවා consumer එකකින් ඒවා process කරයි.
+MEMORY TRICK: Kinesis = data keeps streaming in real time."
+"","Amazon OpenSearch Service.
+USE: Send documents or logs to an OpenSearch domain or collection; define indexes and fields; search with queries; build dashboards to investigate patterns. Example: Search server logs to find errors affecting a particular API.
+සිංහල: Logs සහ text දත්ත ඉක්මනින් සෙවීමට හා විශ්ලේෂණය කිරීමට managed service එකකි. දත්ත OpenSearch වෙත යවා index කර query සහ dashboards භාවිතා කරයි.
+MEMORY TRICK: OpenSearch = search through logs and text."
+"","Amazon Quick.
+USE: Connect supported data sources; prepare or select datasets; create analyses, charts and dashboards; share insights with permitted users. Example: Give managers a dashboard showing monthly revenue and sales trends.
+සිංහල: ව්‍යාපාරික දත්ත තේරුම් ගැනීමට charts සහ dashboards සකස් කරන analytics සේවාවකි. Data source එක සම්බන්ධ කර dataset එක තෝරා visualisations සාදා බෙදාගනී.
+MEMORY TRICK: Quick = quick charts and business insights."
+"","Amazon Redshift.
+USE: Create a Redshift data warehouse; load or query data from sources such as S3; organise data into tables; run SQL analytics; connect BI tools for reporting. Example: Combine years of sales data to produce company-wide financial reports.
+සිංහල: විශාල දත්ත ප්‍රමාණයක් ගබඩා කර business analytics සඳහා SQL queries ධාවනය කරන data warehouse එකකි. Data load කර tables සකසා reports සහ analysis කරයි.
+MEMORY TRICK: Redshift = warehouse for analytical SQL."
+"","Amazon EventBridge.
+USE: Choose or create an event bus; define a rule that matches an event pattern or schedule; select a target such as Lambda, SNS or Step Functions; grant the required permissions; test the event flow. Example: When an order is placed, route the event to a Lambda function to start fulfilment.
+සිංහල: සිදුවීමක් (event) සිදුවූ විට නියමිත නීති අනුව වෙනත් සේවාවකට එය යොමු කරයි. Event bus එකක්, rule එකක් සහ target එකක් සකසයි.
+MEMORY TRICK: EventBridge = events cross a bridge to targets."
+"","Amazon Simple Notification Service (Amazon SNS).
+USE: Create a topic; subscribe endpoints such as email addresses, SQS queues, Lambda functions or HTTP endpoints; publish a message to the topic; SNS delivers it to subscribers. Example: Notify several teams when a production alarm occurs.
+සිංහල: එකම පණිවිඩය subscribers කිහිපදෙනෙකුට යැවීමට භාවිතා කරයි. Topic එකක් සාදා subscribers එකතු කර message එක publish කරයි.
+MEMORY TRICK: SNS = send one notification to many subscribers."
+"","Amazon Simple Queue Service (Amazon SQS).
+USE: Create a queue; configure permissions and retention; producer sends messages; consumer polls and processes them; consumer deletes successfully processed messages. Example: An online shop places each order in a queue so background workers can process orders even when traffic spikes.
+සිංහල: Applications දෙකක් එකිනෙක සෘජුව බලා නොසිට පණිවිඩ පෝලිමක් හරහා වැඩ බෙදාගැනීමට භාවිතා කරයි. Producer message යවයි; consumer එක process කර සාර්ථක වූ පසු delete කරයි.
+MEMORY TRICK: SQS = queue work and let consumers pick it up."
+"","AWS Step Functions.
+USE: Design a state machine; define each step and its input/output; connect supported services such as Lambda; configure retry and failure paths; start an execution and monitor its progress. Example: Coordinate payment, stock checking, shipping and customer notification for an order.
+සිංහල: වැඩක් පියවර කිහිපයකට බෙදා ඒවා නිවැරදි අනුපිළිවෙළට ක්‍රියාත්මක කරයි. State machine එකක් සකසා steps, retries සහ error handling නිර්වචනය කරයි.
+MEMORY TRICK: Step Functions = a workflow's steps in order."
+"","Amazon Connect.
+USE: Create a contact-centre instance; configure phone numbers and user accounts; design contact flows; connect agents and routing profiles; monitor contact activity. Example: A support team handles customer service calls without operating its own call-centre phone infrastructure.
+සිංහල: Customer calls සහ chats කළමනාකරණය කරන cloud contact centre එකකි. Instance එකක් සකසා phone numbers, agents සහ call flows configure කරයි.
+MEMORY TRICK: Connect = connect customers to contact-centre agents."
+"","Amazon Simple Email Service (Amazon SES).
+USE: Verify a sending domain or email identity; configure authentication such as SPF/DKIM as appropriate; request production access if required; integrate the SES API or SMTP interface; monitor bounces and complaints. Example: Send order confirmations and password-reset emails from a web application.
+සිංහල: Application එකකින් විශාල ප්‍රමාණයෙන් email යැවීමට හෝ ලබාගැනීමට භාවිතා කරයි. Domain එක verify කර API/SMTP හරහා email යවයි.
+MEMORY TRICK: SES = send email service."
+"","AWS Budgets.
+USE: Open Billing and Cost Management; create a cost, usage or coverage budget; set a period and amount; define alert thresholds; add email or notification recipients. Example: Alert the project owner when monthly AWS spending reaches 80% of its budget.
+සිංහල: AWS වියදම් හෝ භාවිතය සඳහා සීමාවක් සකසා එය ඉක්මවීමට පෙර alert ලබාගනී. Budget එකක් සහ alert threshold එකක් සකසයි.
+MEMORY TRICK: Budgets = spending limit plus alerts."
+"","AWS Cost and Usage Reports (CUR).
+USE: Configure a cost and usage report in the billing console; choose time granularity and report options; deliver files to an S3 bucket; analyse them with tools such as Athena or other reporting tools. Example: Investigate which accounts, services or resource tags caused a detailed monthly bill.
+සිංහල: AWS සේවා සහ resource අනුව වියදම් හා භාවිතය පිළිබඳ ඉතා සවිස්තර දත්ත වාර්තාවකි. Report එක S3 වෙත ලබාගෙන විශ්ලේෂණය කරයි.
+MEMORY TRICK: CUR = detailed bill line items."
+"","AWS Cost Explorer.
+USE: Open Cost Explorer; select a date range; group costs by service, account, region or tag; apply filters; inspect trends and forecasts. Example: Compare EC2 and S3 spending over the last six months.
+සිංහල: AWS වියදම් charts සහ filters මගින් පරීක්ෂා කිරීමට භාවිතා කරයි. කාල සීමාව තෝරා service/account අනුව වියදම් බලා forecast කළ හැක.
+MEMORY TRICK: Cost Explorer = explore cost charts and trends."
+"","AWS Marketplace.
+USE: Search for a product; review pricing, terms and deployment method; subscribe or purchase with approval; deploy according to the seller's instructions; manage the subscription. Example: Obtain a third-party security appliance or monitoring product for an AWS environment.
+සිංහල: AWS සමඟ භාවිතා කළ හැකි third-party software සහ services මිලදී ගැනීමට හෝ subscribe වීමට ඇති online marketplace එකකි.
+MEMORY TRICK: Marketplace = shop for third-party software."
+"","AWS Batch.
+USE: Define a job definition; create a job queue and compute environment; submit jobs with parameters; Batch schedules them; monitor job status and results. Example: Run thousands of image-processing or scientific calculation jobs overnight.
+සිංහල: එකවර හෝ පෝලිමක් ලෙස විශාල පරිගණක jobs ක්‍රියාත්මක කරයි. Job definition, queue සහ compute environment සකසා jobs submit කරයි.
+MEMORY TRICK: Batch = jobs waiting and running in batches."
+"","Amazon Elastic Compute Cloud (Amazon EC2).
+USE: Choose an Amazon Machine Image; select an instance type; configure network, storage, key pair and security group; launch the instance; connect securely; install and run software; monitor, patch and stop or terminate it when no longer needed. Example: Host a Java application on a Linux EC2 instance.
+සිංහල: Cloud තුළ virtual server එකක් ලබාදෙන සේවාවකි. OS image, CPU/RAM instance type, network සහ security සකසා instance එක launch කර application එක run කරයි.
+MEMORY TRICK: EC2 = rent a virtual computer/server."
+"","AWS Elastic Beanstalk.
+USE: Package your application; choose a platform/runtime; upload the version; create an environment; Beanstalk provisions resources such as EC2 and load balancing as configured; deploy updates and monitor health. Example: Deploy a Java web application without manually creating every underlying resource.
+සිංහල: Application code එක upload කළ විට අවශ්‍ය infrastructure බොහෝමයක් ස්වයංක්‍රීයව සකසා deploy කරන සේවාවකි.
+MEMORY TRICK: Beanstalk = upload app; AWS handles much of the platform."
+"","Amazon Lightsail.
+USE: Choose a blueprint such as Linux, WordPress or an application stack; select a plan; launch the instance; connect and configure the site; optionally add a static IP, database or load balancer. Example: Host a small WordPress website with a simple monthly plan.
+සිංහල: කුඩා website හෝ application සඳහා සරලව cloud server එකක් සකස් කිරීමට භාවිතා කරයි. Blueprint සහ plan එක තෝරා instance එක launch කරයි.
+MEMORY TRICK: Lightsail = simple starter server."
+"","AWS Outposts.
+USE: Work with AWS to order and install an Outposts rack or server; connect it to the AWS Region; create supported local resources using familiar AWS tools; operate and monitor it with AWS. Example: Run an application close to factory equipment while using AWS APIs and management.
+සිංහල: AWS infrastructure එක customer ගේම data centre එක තුළ ස්ථාපනය කර AWS සේවා local ලෙස භාවිතා කිරීමට උපකාරී වේ.
+MEMORY TRICK: Outposts = AWS equipment at your premises."
+"","Amazon Elastic Container Registry (Amazon ECR).
+USE: Create a repository; authenticate Docker or another supported client; build an image; tag it; push it to ECR; configure ECS, EKS or another runtime to pull the image. Example: Store versioned Docker images for a microservice before deploying them to ECS.
+සිංහල: Docker වැනි container images ආරක්ෂිතව ගබඩා කරන registry එකකි. Repository එකක් සාදා image build, tag කර push කර deployment එකට ලබාදෙයි.
+MEMORY TRICK: ECR = container image registry."
+"","Amazon Elastic Container Service (Amazon ECS).
+USE: Create a cluster; define a task definition describing images, CPU, memory and settings; configure a service or run a task; choose EC2 or Fargate capacity; connect networking and load balancing; monitor tasks. Example: Run a containerised API service with multiple copies for availability.
+සිංහල: Containers deploy කිරීම සහ පාලනය කිරීම සඳහා AWS orchestration සේවාවකි. Cluster, task definition සහ service සකසා containers run කරයි.
+MEMORY TRICK: ECS = orchestrate/run containers with AWS tools."
+"","Amazon Elastic Kubernetes Service (Amazon EKS).
+USE: Create an EKS cluster; configure worker capacity using managed node groups or Fargate where supported; set up access and networking; deploy Kubernetes manifests; monitor and update the cluster. Example: Run a microservices platform that already uses Kubernetes.
+සිංහල: Kubernetes භාවිතයෙන් containers කළමනාකරණය කිරීමට AWS ලබාදෙන managed service එකකි. Cluster එකක් සකසා nodes සහ Kubernetes deployments පාලනය කරයි.
+MEMORY TRICK: EKS = managed Kubernetes."
+"","AWS Support.
+USE: Select an appropriate support plan; open the AWS Support Center; create a case with the affected service, impact and details; track responses and follow requested troubleshooting steps. Example: Ask AWS Support for help diagnosing a production service issue, subject to plan coverage.
+සිංහල: AWS ගැටලු සහ තාක්ෂණික ප්‍රශ්න සඳහා AWS වෙතින් සහාය ලබාගැනීමේ සේවාවකි. Support plan එක අනුව case එකක් විවෘත කර විස්තර ලබාදෙයි.
+MEMORY TRICK: Support = ask AWS for help."
+"","Amazon Aurora.
+USE: Create an Aurora DB cluster; choose engine compatibility and instance or serverless configuration; configure network, credentials and security; connect using the cluster endpoint; create schemas and manage backups. Example: Run an online transaction database for a business application.
+සිංහල: MySQL/PostgreSQL සමඟ අනුකූල managed relational database එකකි. Aurora cluster එකක් සකසා application එක endpoint එකෙන් connect කරයි.
+MEMORY TRICK: Aurora = relational database engine built for AWS."
+"","Amazon DocumentDB (with MongoDB compatibility).
+USE: Create a DocumentDB cluster; configure VPC access, security and credentials; connect using a compatible driver; store and query documents; configure backups and monitoring. Example: Store product catalog records whose fields can vary between products.
+සිංහල: JSON ආකාරයේ documents ගබඩා කර query කිරීමට managed database එකකි. Cluster එකක් සකසා MongoDB-compatible driver එකකින් connect කරයි.
+MEMORY TRICK: DocumentDB = store document-shaped data."
+"","Amazon DynamoDB.
+USE: Design the access patterns first; create a table with a partition key and optional sort key; choose capacity mode; write and read items through the SDK or API; add indexes where needed. Example: Store shopping-cart items or user-session data accessed by known keys.
+සිංහල: වේගවත් key-value/document NoSQL database එකකි. Table එකක් සාදා partition key නිර්වචනය කර application එකෙන් items read/write කරයි.
+MEMORY TRICK: DynamoDB = fast NoSQL key-value/document store."
+"","Amazon ElastiCache.
+USE: Choose an engine and deployment mode; create a cache; configure network and security; connect the application; cache frequently requested data with an expiry strategy; monitor memory and hit rate. Example: Cache frequently viewed product information to reduce database load.
+සිංහල: නිතර අවශ්‍ය දත්ත memory තුළ තබා ඉක්මනින් ලබාදෙන cache සේවාවකි. Cache cluster එකක් සකසා application එකෙන් connect කර දත්ත තාවකාලිකව cache කරයි.
+MEMORY TRICK: ElastiCache = cache in memory for speed."
+"","Amazon Neptune.
+USE: Create a Neptune database; model entities as vertices and relationships as edges; load graph data; query it using supported graph query languages; secure and monitor access. Example: Find connections between people, accounts and transactions in a relationship network.
+සිංහල: දත්ත අතර සම්බන්ධතා graph ආකාරයෙන් ගබඩා කර විමසීමට භාවිතා කරයි. Nodes සහ edges ලෙස data model කර graph queries ධාවනය කරයි.
+MEMORY TRICK: Neptune = graph of connected things."
+"","Amazon Relational Database Service (Amazon RDS).
+USE: Choose a database engine; create a DB instance or supported cluster; configure storage, networking, credentials and backups; connect from an application; manage schema and performance. Example: Use PostgreSQL for an application that stores customers, orders and payments.
+සිංහල: MySQL, PostgreSQL, SQL Server වැනි relational databases පහසුවෙන් පවත්වා ගැනීමට managed service එකකි. Engine එක තෝරා DB එක සකසා application එක connect කරයි.
+MEMORY TRICK: RDS = managed relational database."
+"","AWS Command Line Interface (AWS CLI).
+USE: Install the CLI; configure credentials through an approved method such as IAM Identity Center or a role; select a profile and Region; run commands; automate repeatable tasks in scripts. Example: List S3 buckets or start an EC2 instance from a terminal.
+සිංහල: Terminal එකෙන් AWS services පාලනය කිරීමට command-line tool එකකි. CLI install කර නිවැරදි credentials/profile සකසා commands ධාවනය කරයි.
+MEMORY TRICK: CLI = control AWS by typing commands."
+"","AWS CodeBuild.
+USE: Connect a source repository or provide source; define build commands in a buildspec file; configure environment and permissions; start a build; store output artifacts. Example: Automatically compile and unit-test a Java project after a code change.
+සිංහල: Source code compile කිරීම සහ tests ධාවනය කිරීම AWS මගින් managed කරන සේවාවකි. Repository එක සම්බන්ධ කර buildspec සකසා build එක run කරයි.
+MEMORY TRICK: CodeBuild = build and test code."
+"","AWS CodePipeline.
+USE: Create a pipeline; select a source provider; add build and test actions such as CodeBuild; add a deployment action; configure approvals and permissions; monitor each execution. Example: Push code to a repository and automatically build, test and deploy it.
+සිංහල: Code change එකකින් පටන්ගෙන build, test සහ deployment දක්වා software release පියවර ස්වයංක්‍රීය කරයි.
+MEMORY TRICK: CodePipeline = pipeline from source to deployment."
+"","AWS X-Ray.
+USE: Instrument supported application components; send trace data to X-Ray; inspect service maps and traces; identify slow or failing components. Example: Trace a customer request through API Gateway, Lambda and a downstream service to find latency.
+සිංහල: Distributed application එකක request එක ගමන් කරන සේවා සහ ප්‍රමාද/දෝෂ ඇති ස්ථාන සොයාගැනීමට භාවිතා කරයි.
+MEMORY TRICK: X-Ray = trace a request through services."
+"","Amazon AppStream 2.0.
+USE: Create an AppStream fleet and stack; prepare an image containing the applications; configure user access and policies; assign users; they sign in and stream apps. Example: Let contractors use a specialised Windows application from their own devices.
+සිංහල: Desktop application එකක් user ගේ computer එකට සම්පූර්ණයෙන් install නොකර browser හරහා stream කර භාවිතා කිරීමට ලබාදෙයි.
+MEMORY TRICK: AppStream = stream an application to a browser."
+"","Amazon WorkSpaces.
+USE: Choose a directory and WorkSpaces bundle; configure users, network and security; provision desktops; users connect through the WorkSpaces client or supported access method. Example: Provide employees with centrally managed desktops for remote work.
+සිංහල: Cloud තුළ virtual desktop එකක් සකසා දුර සිට භාවිතා කිරීමට ලබාදෙන සේවාවකි. Users සහ desktop configuration සකසා desktops provision කරයි.
+MEMORY TRICK: WorkSpaces = a desktop in the cloud."
+"","Amazon WorkSpaces Secure Browser.
+USE: Configure a portal; define identity, network and access controls; set website restrictions and session policies; give users portal access; monitor usage. Example: Allow a third-party worker to access an internal web application without exposing the full corporate network or local device.
+සිංහල: ආරක්ෂිතව web applications භාවිතා කිරීමට isolated browser session එකක් ලබාදෙයි. Portal, user access සහ website/security policies සකසයි.
+MEMORY TRICK: Secure Browser = isolated browser access."
+"","AWS Amplify.
+USE: Start or connect a frontend project; configure hosting and build settings; connect supported backend capabilities such as authentication or data APIs; deploy from a repository; manage environments. Example: Host a React web application and connect it to AWS authentication and APIs.
+සිංහල: Web/mobile frontend applications ඉක්මනින් build, backend services සමඟ connect සහ host කිරීමට උපකාරී වේ.
+MEMORY TRICK: Amplify = build and host web/mobile apps."
+"","AWS IoT Core.
+USE: Register or provision devices; create certificates and policies; connect devices using supported protocols; publish/subscribe to MQTT topics; route messages to AWS services for processing. Example: Send temperature readings from factory sensors to AWS for monitoring.
+සිංහල: Sensors සහ smart devices ආරක්ෂිතව AWS cloud එකට connect කර messages හුවමාරු කිරීමට භාවිතා කරයි.
+MEMORY TRICK: IoT Core = connect devices to the cloud."
+"","Amazon Comprehend.
+USE: Provide text or documents through the console or API; choose an analysis operation or train a supported custom model; review the returned labels and confidence. Example: Analyse customer feedback to identify positive and negative comments.
+සිංහල: Text එකක sentiment, names, places සහ ප්‍රධාන අදහස් වැනි දේ AI මගින් හඳුනාගනී.
+MEMORY TRICK: Comprehend = understand the meaning of text."
+"","Amazon Lex.
+USE: Define intents, sample utterances and slots; configure responses and fulfilment; test the bot; integrate it into a website, app or contact centre. Example: A chatbot asks for an order number and provides delivery status.
+සිංහල: මිනිසුන්ගේ සාමාන්‍ය භාෂාව තේරුම්ගෙන පිළිතුරු දෙන chatbot/voice bot සෑදීමට භාවිතා කරයි.
+MEMORY TRICK: Lex = chatbot understands what a user says."
+"","Amazon Polly.
+USE: Send text to Polly; select a language and voice; choose supported speech settings; generate audio; save or stream the audio. Example: Read website articles aloud for users.
+සිංහල: ලිඛිත text එක කථනය/ශබ්දය බවට පරිවර්තනය කරයි. Text, language සහ voice තෝරා audio file එකක් ලබාගනී.
+MEMORY TRICK: Polly = text speaks aloud."
+"","Amazon Q.
+USE: Choose the relevant Amazon Q experience; sign in with the required identity and permissions; ask questions or use supported IDE/business integrations; review generated answers and verify important outputs. Example: Ask Amazon Q Developer to explain code or help troubleshoot an AWS development issue.
+සිංහල: වැඩ සහ software development කටයුතු සඳහා ප්‍රශ්නවලට පිළිතුරු, code සහාය සහ තොරතුරු ලබාදෙන generative AI assistant සේවාවකි.
+MEMORY TRICK: Amazon Q = ask an AI assistant for help."
+"","Amazon Rekognition.
+USE: Provide an image or video through an API; choose the detection operation; process the response; build application logic around the results while respecting privacy and applicable laws. Example: Detect labels such as 'car' or 'bicycle' in uploaded images.
+සිංහල: Images සහ videos තුළ ඇති objects, text සහ වෙනත් visual features AI මගින් හඳුනාගනී.
+MEMORY TRICK: Rekognition = recognise things in images/video."
+"","Amazon SageMaker AI.
+USE: Prepare a dataset; choose a notebook or development environment; select an algorithm or framework; train and evaluate a model; deploy an endpoint or batch inference; monitor performance. Example: Train a model to predict customer churn from historical data.
+සිංහල: Machine learning models සෑදීම, train කිරීම සහ deploy කිරීම සඳහා සම්පූර්ණ platform එකකි.
+MEMORY TRICK: SageMaker AI = make/train/deploy ML models."
+"","Amazon Textract.
+USE: Submit a document or image; choose text, forms or tables analysis; retrieve extracted text and structure; validate results in your application. Example: Extract invoice numbers and totals from scanned invoices.
+සිංහල: Scanned documents සහ images වලින් text, forms සහ tables හඳුනාගෙන දත්ත ලබාගනී.
+MEMORY TRICK: Textract = extract text from documents."
+"","Amazon Transcribe.
+USE: Provide an audio file or supported live audio stream; select language and options; start transcription; retrieve and review the transcript. Example: Convert recorded customer-support calls into searchable text.
+සිංහල: කථනය හෝ audio එක ලිඛිත text බවට පරිවර්තනය කරයි.
+MEMORY TRICK: Transcribe = speech becomes text."
+"","Amazon Translate.
+USE: Submit text or supported documents through the API or console; choose source and target languages or automatic source detection; retrieve translated output; review critical translations. Example: Translate product descriptions from English into Japanese.
+සිංහල: එක් භාෂාවක text එකක් තවත් භාෂාවකට machine translation මගින් පරිවර්තනය කරයි.
+MEMORY TRICK: Translate = one language becomes another."
+"","AWS Auto Scaling.
+USE: Select supported scalable resources; define minimum, maximum and desired capacity; configure scaling policies and metrics; monitor scaling activity. Example: Add EC2 capacity when application traffic increases and scale in when demand falls.
+සිංහල: ඉල්ලුම අනුව resources ස්වයංක්‍රීයව වැඩි හෝ අඩු කරයි. Min/max capacity සහ scaling policy සකසයි.
+MEMORY TRICK: Auto Scaling = add/remove capacity with demand."
+"","AWS CloudFormation.
+USE: Write or obtain a YAML/JSON template; describe resources and dependencies; create a stack; review changes; update the template and stack as infrastructure changes. Example: Recreate the same VPC, subnets, security groups and EC2 resources consistently in multiple environments.
+සිංහල: Template එකකින් AWS infrastructure ස්වයංක්‍රීයව සාදා පාලනය කරන Infrastructure as Code සේවාවකි.
+MEMORY TRICK: CloudFormation = infrastructure described as a template."
+"","AWS CloudTrail.
+USE: Enable an appropriate trail or use event history; choose event types and destinations; send logs to S3 or CloudWatch Logs as configured; search events for who did what and when. Example: Find which identity changed an EC2 security group.
+සිංහල: AWS account එකේ කවුරුන් කුමන API action එක කළාද යන්න audit කිරීමට records තබයි.
+MEMORY TRICK: CloudTrail = trail of who did what in the account."
+"","Amazon CloudWatch.
+USE: Send service or application metrics/logs to CloudWatch; create dashboards; define alarms and thresholds; connect alarm actions to notifications or automation. Example: Alert the operations team when EC2 CPU utilisation remains high.
+සිංහල: AWS resources සහ applications වල metrics/logs නිරීක්ෂණය කර alarms සකසන monitoring සේවාවකි.
+MEMORY TRICK: CloudWatch = watch metrics, logs and alarms."
+"","AWS Compute Optimizer.
+USE: Enable the service; allow required metrics and permissions; review recommendations for supported resources; evaluate risk and cost impact before applying changes. Example: Identify an EC2 instance that may be oversized for its workload.
+සිංහල: Resource භාවිතය විශ්ලේෂණය කර වඩා සුදුසු instance size හෝ configuration නිර්දේශ කරයි.
+MEMORY TRICK: Compute Optimizer = right-size resources."
+"","AWS Config.
+USE: Enable a recorder; choose resource types and delivery settings; configure managed or custom rules; review compliance results and configuration history. Example: Detect S3 buckets that do not meet an encryption requirement.
+සිංහල: AWS resources වල configuration changes track කර rules අනුව compliance පරීක්ෂා කරයි.
+MEMORY TRICK: Config = record resource settings and check rules."
+"","AWS Control Tower.
+USE: Set up the landing zone; configure organisational units and accounts; apply preventive/detective controls (guardrails); monitor governance across accounts. Example: Establish a centrally governed AWS environment for development, test and production accounts.
+සිංහල: AWS accounts කිහිපයක් සඳහා ආරක්ෂිත සහ පාලිත multi-account environment එකක් සකස් කරයි.
+MEMORY TRICK: Control Tower = govern a multi-account landing zone."
+"","AWS Health Dashboard.
+USE: Open the dashboard; review current and upcoming events; filter by affected services or resources; follow recommended actions; configure notifications where available. Example: Check whether an AWS service event is affecting resources in your Region.
+සිංහල: AWS සේවා ගැටලු, නඩත්තු සහ ඔබගේ resources වලට බලපාන events පෙන්වයි.
+MEMORY TRICK: Health Dashboard = AWS service events affecting you."
+"","AWS License Manager.
+USE: Configure licence rules and inventory; define allowed configurations; track licence consumption; review reports and compliance. Example: Track usage of commercial software licences on EC2 instances.
+සිංහල: Commercial software licences භාවිතය සහ නීති අනුකූලතාව කළමනාකරණය කිරීමට උපකාරී වේ.
+MEMORY TRICK: License Manager = track software licences."
+"","AWS Management Console.
+USE: Sign in securely; select an account/role and Region; open a service; create, configure, monitor or delete resources through the interface. Example: Launch an EC2 instance using the web console rather than commands.
+සිංහල: Browser එකෙන් AWS services භාවිතා කර පාලනය කරන graphical interface එකකි.
+MEMORY TRICK: Console = click to manage AWS in a browser."
+"","AWS Organizations.
+USE: Create or use an organisation; invite or create member accounts; group accounts into organisational units; apply service control policies; configure consolidated billing. Example: Separate production and development accounts while centrally applying restrictions.
+සිංහල: AWS accounts කිහිපයක් එකම organization එකක් යටතේ පාලනය කර consolidated billing සහ policies යෙදීමට භාවිතා කරයි.
+MEMORY TRICK: Organizations = manage many AWS accounts together."
+"","AWS Service Catalog.
+USE: Define products and versions (often CloudFormation templates); organise them into portfolios; grant access; users launch approved products; administrators manage updates. Example: Let developers provision only approved standard application environments.
+සිංහල: Organization එක අනුමත කළ infrastructure templates/products catalogue එකක් ලෙස ලබාදෙයි.
+MEMORY TRICK: Service Catalog = menu of approved IT products."
+"","AWS Service Quotas.
+USE: Search for a service quota; check the applied and adjustable values; set alerts where supported; request an increase when needed. Example: Check the EC2 vCPU quota before launching a large fleet.
+සිංහල: AWS services වල resource limits පෙන්වා අවශ්‍ය විට quota වැඩි කිරීම ඉල්ලීමට භාවිතා කරයි.
+MEMORY TRICK: Service Quotas = check/request service limits."
+"","AWS Systems Manager.
+USE: Set up the required managed-instance permissions and agent; group resources; use capabilities such as Session Manager, Run Command, Patch Manager or Automation; review operational results. Example: Patch a fleet of Linux EC2 instances without opening inbound SSH access when using Session Manager.
+සිංහල: EC2 සහ hybrid servers දුරස්ථව පාලනය, patch කිරීම සහ automation කිරීම සඳහා tools එකතුවකි.
+MEMORY TRICK: Systems Manager = operate and patch server fleets."
+"","AWS Trusted Advisor.
+USE: Open Trusted Advisor; review available checks; prioritise findings; apply recommended changes after validating their impact. Example: Identify an exposed security group or underused resources.
+සිංහල: Cost, security, performance සහ reliability වැඩිදියුණු කිරීමට AWS නිර්දේශ සහ checks ලබාදෙයි.
+MEMORY TRICK: Trusted Advisor = AWS best-practice recommendations."
+"","AWS Well-Architected Tool.
+USE: Define a workload; answer questions across the framework pillars; review high-risk issues; create improvement plans and track progress. Example: Review a production application for security, reliability and cost risks.
+සිංහල: AWS best practices අනුව application/workload architecture එක පරීක්ෂා කර අවදානම් සහ වැඩිදියුණු කිරීම් හඳුනාගනී.
+MEMORY TRICK: Well-Architected Tool = review workload design against pillars."
+"","AWS Application Discovery Service.
+USE: Deploy the appropriate discovery tooling or agentless collection; gather server configuration and utilisation data; review application dependencies; use findings to plan migration. Example: Discover which on-premises servers communicate with a legacy database before moving them to AWS.
+සිංහල: On-premises servers සහ ඒවා අතර dependencies සොයා migration planning සඳහා දත්ත එකතු කරයි.
+MEMORY TRICK: Discovery = find servers and dependencies before migration."
+"","AWS Application Migration Service (AWS MGN).
+USE: Install the replication agent on source servers; configure replication; launch test instances; validate applications; perform cutover when ready. Example: Move a physical or virtual server workload to EC2 with minimal re-architecture.
+සිංහල: පවතින servers බොහෝ වෙනස්කම් නොකර AWS වෙත migrate කිරීමට උපකාරී වේ. Data replicate කර test launch එකක් කර පසුව cutover කරයි.
+MEMORY TRICK: Migration Service = replicate servers and move them to AWS."
+"","AWS Database Migration Service (AWS DMS).
+USE: Assess source and target compatibility; create source and target endpoints; configure a replication instance or supported serverless replication; define a migration task; run full load and optionally change data capture; validate data. Example: Migrate an on-premises Oracle database to an AWS database target.
+සිංහල: Database එකක් source එකෙන් target එකකට migrate කිරීමට භාවිතා කරයි. Endpoints සහ task එක සකසා full load සහ අවශ්‍ය නම් ongoing changes replicate කරයි.
+MEMORY TRICK: DMS = move/replicate database data."
+"","Migration Evaluator.
+USE: Collect server inventory and utilisation data; provide workload and licensing information; analyse right-sizing and cost scenarios; review the business case. Example: Estimate likely AWS costs before migrating a data centre.
+සිංහල: On-premises environment එකේ දත්ත භාවිතයෙන් AWS migration එකේ වියදම් සහ business case ඇස්තමේන්තු කරයි.
+MEMORY TRICK: Evaluator = estimate migration cost and business case."
+"","AWS Migration Hub.
+USE: Set up the migration project; group servers into applications; connect supported migration tools; monitor progress and status centrally. Example: Track multiple application migrations during a data-centre move.
+සිංහල: AWS වෙත ගෙන යන applications සහ servers වල migration progress එක තැනකින් නිරීක්ෂණය කරයි.
+MEMORY TRICK: Migration Hub = track migrations centrally."
+"","AWS Schema Conversion Tool (AWS SCT).
+USE: Connect to source and target databases; assess conversion compatibility; convert schema and supported code; review items needing manual changes; apply the converted schema to the target. Example: Assess and convert an Oracle schema for migration to PostgreSQL.
+සිංහල: Database engine එක වෙනස් කරන migration එකකදී schema සහ code objects target engine එකට පරිවර්තනය කිරීමට උපකාරී වේ.
+MEMORY TRICK: SCT = convert database schema between engines."
+"","Amazon API Gateway.
+USE: Create an API; define routes/resources and methods; integrate with Lambda, HTTP backends or other supported services; configure authentication, throttling and stages; deploy and monitor. Example: Expose a REST API for a mobile app that invokes Lambda functions.
+සිංහල: Application backend එකට API endpoints සාදා, ආරක්ෂා කර සහ පාලනය කිරීමට භාවිතා කරයි.
+MEMORY TRICK: API Gateway = front door for APIs."
+"","Amazon CloudFront.
+USE: Choose an origin such as S3 or an application server; create a distribution; configure cache behaviours, HTTPS and access controls; point a domain to the distribution; monitor delivery. Example: Deliver website images, videos and static files quickly to users around the world.
+සිංහල: ලෝකය පුරා users වෙත content ළඟම edge locations වලින් වේගයෙන් ලබාදෙන CDN සේවාවකි.
+MEMORY TRICK: CloudFront = deliver cached content near users."
+"","AWS Direct Connect.
+USE: Arrange a connection at a supported Direct Connect location; configure a virtual interface and routing; connect through an approved network provider or partner; secure traffic as required. Example: Connect a company data centre to its AWS VPC for consistent private network connectivity.
+සිංහල: Company network එකෙන් AWS වෙත dedicated network connection එකක් ලබාදෙයි.
+MEMORY TRICK: Connect = connect customers to contact-centre agents."
+"","AWS Global Accelerator.
+USE: Create an accelerator; configure listeners and endpoint groups; register supported endpoints such as load balancers or public IPs; use the static anycast IP addresses or DNS name; monitor health. Example: Direct users to a healthy regional application endpoint with improved global routing.
+සිංහල: ලෝකයේ විවිධ ස්ථානවල users ගේ traffic AWS global network හරහා සුදුසු healthy endpoint එකකට යොමු කරයි.
+MEMORY TRICK: Global Accelerator = route users over AWS global network."
+"","AWS PrivateLink.
+USE: Create or use a supported endpoint service; create an interface VPC endpoint in the consumer VPC; configure security groups and DNS; access the service through private IP addresses. Example: Allow a VPC to privately access a partner's service hosted in another VPC.
+සිංහල: Public internet හරහා නොයවා VPC එකකින් වෙනත් supported service එකකට private connection එකක් සපයයි.
+MEMORY TRICK: PrivateLink = private access to supported services."
+"","Amazon Route 53.
+USE: Register or use a domain; create a hosted zone; add DNS records such as A, AAAA, CNAME or alias records; configure routing policies and health checks if needed. Example: Direct www.example.com to a CloudFront distribution or load balancer.
+සිංහල: Domain name එක IP address හෝ application endpoint එකකට සම්බන්ධ කරන DNS සේවාවකි.
+MEMORY TRICK: Route 53 = DNS directs names to endpoints."
+"","AWS Transit Gateway.
+USE: Create a transit gateway; attach VPCs and supported VPN or Direct Connect connections; configure route tables and propagation; test connectivity and control traffic. Example: Connect dozens of VPCs through one central network hub rather than many separate peering links.
+සිංහල: VPCs සහ on-premises networks කිහිපයක් මධ්‍යම network hub එකක් හරහා සම්බන්ධ කරයි.
+MEMORY TRICK: Transit Gateway = central hub for VPC/network connections."
+"","Amazon Virtual Private Cloud (Amazon VPC).
+USE: Create a VPC with a CIDR range; create subnets in Availability Zones; configure route tables, internet/NAT gateways and security controls; launch resources into the required subnets. Example: Place public-facing load balancers in public subnets and application/database servers in private subnets.
+සිංහල: AWS තුළ ඔබටම වෙන්වූ virtual network එකක් සකසා IP ranges, subnets, routes සහ security පාලනය කරයි.
+MEMORY TRICK: VPC = your isolated network in AWS."
+"","AWS VPN.
+USE: Choose the VPN type; configure the AWS endpoint and customer/user side; exchange required configuration; set routing and authentication; test the encrypted connection. Example: Securely connect an office network or remote worker to AWS.
+සිංහල: Internet වැනි network එකක් හරහා encrypted tunnel එකක් සාදා AWS වෙත ආරක්ෂිතව connect කරයි.
+MEMORY TRICK: VPN = encrypted tunnel into AWS."
+"","AWS Site-to-Site VPN.
+USE: Create a virtual private gateway or use a transit gateway; create a customer gateway representation; configure the VPN connection and tunnels; apply routing on both sides; test connectivity. Example: Connect a company office network to a VPC securely.
+සිංහල: Office/data centre network එක සහ AWS VPC එක අතර encrypted site-to-site connection එකක් සකසයි.
+MEMORY TRICK: Site-to-Site VPN = encrypted network-to-network tunnel."
+"","AWS Client VPN.
+USE: Create a Client VPN endpoint; configure authentication and client CIDR; associate target subnets; define authorisation and routes; distribute the client configuration to users. Example: Allow an employee working from home to securely access private resources in a VPC.
+සිංහල: Individual remote users ලාගේ computers වලින් AWS private network වෙත ආරක්ෂිත VPN connection එකක් ලබාදෙයි.
+MEMORY TRICK: CLI = control AWS by typing commands."
+"","AWS Artifact.
+USE: Open Artifact in the AWS console; search for the required report or agreement; review eligibility and terms; download or accept as authorised. Example: Obtain an AWS compliance report to support a customer's audit.
+සිංහල: AWS compliance සහ security reports සහ agreements ලබාගැනීමට ඇති portal එකකි.
+MEMORY TRICK: Artifact = compliance reports and agreements."
+"","AWS Certificate Manager (ACM).
+USE: Request or import a certificate; validate domain ownership; attach the certificate to a supported service such as an Application Load Balancer or CloudFront; manage renewal and status. Example: Enable HTTPS for a website using a certificate attached to a load balancer.
+සිංහල: Website/API සඳහා HTTPS encryption භාවිතා කරන SSL/TLS certificates ලබාගෙන කළමනාකරණය කරයි.
+MEMORY TRICK: ACM = manage HTTPS/TLS certificates."
+"","AWS CloudHSM.
+USE: Create an HSM cluster; initialise and manage HSM users; configure applications or supported integrations to use the HSM; manage keys and access under your security procedures. Example: Perform cryptographic operations where an organisation requires dedicated HSM control.
+සිංහල: Cryptographic keys සහ operations සඳහා dedicated hardware security module පහසුකමක් ලබාදෙයි.
+MEMORY TRICK: CloudHSM = dedicated hardware for cryptographic keys."
+"","Amazon Cognito.
+USE: Create a user pool for user directories and sign-in; optionally configure an identity pool for AWS credentials; set app clients and hosted UI or SDK integration; connect the application and enforce permissions. Example: Let customers register and sign in to an online shopping application.
+සිංහල: Web/mobile app එකකට user registration, login සහ authentication ලබාදීමට භාවිතා කරයි.
+MEMORY TRICK: Cognito = customer sign-up and sign-in."
+"","Amazon Detective.
+USE: Enable Detective in the account or organisation; allow it to build its behaviour graph; investigate findings and entities; follow relationships and timelines to understand suspicious activity. Example: Investigate how a suspicious identity interacted with AWS resources.
+සිංහල: Security incidents පිළිබඳ සම්බන්ධ දත්ත එකට විශ්ලේෂණය කර සිදුවූ දේ සොයාගැනීමට උපකාරී වේ.
+MEMORY TRICK: Detective = investigate security activity and relationships."
+"","AWS Directory Service.
+USE: Choose the directory type; create or connect a directory; configure network connectivity and DNS; join supported resources; manage users and policies through directory tools. Example: Join Windows EC2 instances to a managed Microsoft AD domain.
+සිංහල: Users, computers සහ policies කළමනාකරණය කරන directory service එකක් AWS මත ලබාදෙයි.
+MEMORY TRICK: Directory Service = managed directory/user domain."
+"","AWS Firewall Manager.
+USE: Set up prerequisites and administrator account; define policies for supported protections such as WAF or security groups; choose accounts/resources; monitor policy compliance. Example: Apply a standard web firewall policy to all public applications across an organisation.
+සිංහල: AWS accounts කිහිපයක security firewall policies මධ්‍යම ලෙස සකසා පාලනය කරයි.
+MEMORY TRICK: Firewall Manager = central firewall policy management."
+"","Amazon GuardDuty.
+USE: Enable GuardDuty in the required accounts and Regions; configure organisation-wide management if needed; review findings; investigate and respond using security procedures. Example: Detect unusual API activity or suspicious network behaviour in an AWS account.
+සිංහල: AWS environment එකේ සැක සහිත ක්‍රියාකාරකම් හඳුනාගන්නා threat detection සේවාවකි.
+MEMORY TRICK: GuardDuty = guard watching for threats."
+"","AWS Identity and Access Management (IAM).
+USE: Prefer roles and federation where appropriate; create identities only as needed; attach least-privilege policies; use temporary credentials and MFA; review access regularly. Example: Give an EC2 instance a role that permits reading one specific S3 bucket.
+සිංහල: AWS resources වෙත කවුරුන්ට මොනවා කළ හැකිද යන්න පාලනය කරන identity සහ permission සේවාවකි.
+MEMORY TRICK: IAM = who can do what in AWS."
+"","AWS IAM Identity Center.
+USE: Enable Identity Center; connect or create an identity source; create users/groups; assign permission sets to AWS accounts; users sign in through the access portal. Example: Employees use one company login to access permitted development and production accounts.
+සිංහල: Employees ලාට එකම sign-in portal එකකින් අවසර ඇති AWS accounts වෙත SSO access ලබාදෙයි.
+MEMORY TRICK: IAM = who can do what in AWS."
+"","Amazon Inspector.
+USE: Enable Inspector; configure accounts and supported resource coverage; review findings by severity and affected resource; patch or remediate issues; track status. Example: Find vulnerable software packages on EC2 instances or container images.
+සිංහල: EC2, container images සහ supported workloads වල vulnerabilities සොයා risk findings ලබාදෙයි.
+MEMORY TRICK: Inspector = inspect workloads for vulnerabilities."
+"","AWS Key Management Service (AWS KMS).
+USE: Create or use an appropriate KMS key; define key policies and grants; select the key when enabling encryption; allow authorised services/users to use it; monitor key usage. Example: Encrypt an S3 bucket or EBS volume with a KMS key.
+සිංහල: Data encrypt/decrypt කිරීමට අවශ්‍ය cryptographic keys සෑදීම සහ පාලනය කිරීමේ සේවාවකි.
+MEMORY TRICK: Think of the service's main job: Creates and manages cryptographic keys used to encrypt and decrypt data across AWS services and applications."
+"","Amazon Macie.
+USE: Enable Macie; configure S3 bucket scope and discovery jobs; review sensitive-data findings; investigate exposure and apply access/encryption controls. Example: Find S3 objects that may contain customer personal information.
+සිංහල: S3 තුළ ඇති sensitive data/PII හඳුනාගෙන අවදානම් පෙන්වයි.
+MEMORY TRICK: Macie = find sensitive data in S3."
+"","AWS Resource Access Manager (AWS RAM).
+USE: Select a supported resource; create a resource share; specify principals and permissions; accept the share if required; access the shared resource from the recipient account. Example: Share a subnet or other supported network resource with another account.
+සිංහල: AWS accounts කිහිපයක් අතර supported resources ආරක්ෂිතව share කිරීමට භාවිතා කරයි.
+MEMORY TRICK: RAM = share supported resources across accounts."
+"","AWS Secrets Manager.
+USE: Create a secret; enter the sensitive value; set access permissions and rotation where supported; retrieve it securely through an SDK or service integration instead of hardcoding it. Example: Let an application retrieve a database password at runtime.
+සිංහල: Passwords සහ API keys වැනි රහස් දත්ත ආරක්ෂිතව ගබඩා කර application එකට අවශ්‍ය විට ලබාදෙයි.
+MEMORY TRICK: ECR = container image registry."
+"","AWS Security Hub.
+USE: Enable Security Hub; configure accounts and Regions; enable relevant standards and integrations; review and prioritise findings; assign remediation. Example: View security findings from GuardDuty, Inspector and other integrations in one place.
+සිංහල: විවිධ AWS security services වල findings එකම dashboard එකකින් එකතු කර පරීක්ෂා කරයි.
+MEMORY TRICK: Security Hub = central view of security findings."
+"","AWS Shield.
+USE: Use the protections provided by Shield Standard automatically for eligible services; consider Shield Advanced for enhanced protections and support; associate supported resources and follow response guidance. Example: Help protect a public website hosted behind supported AWS edge or load-balancing services from DDoS attacks.
+සිංහල: Website සහ applications වලට එල්ල වන DDoS attacks වලින් ආරක්ෂා කිරීමට භාවිතා කරයි.
+MEMORY TRICK: Shield = DDoS protection shield."
+"","AWS Web Application Firewall (AWS WAF).
+USE: Create a web ACL; add managed or custom rules; associate it with a supported resource such as CloudFront or an Application Load Balancer; monitor sampled requests and logs; tune rules carefully. Example: Block requests matching known malicious patterns or rate-limit abusive clients.
+සිංහල: Web application එකට එන HTTP/HTTPS requests rules අනුව allow හෝ block කරයි.
+MEMORY TRICK: WAF = web request filter/firewall."
+"","AWS Fargate.
+USE: Package the application as a container image; define CPU, memory, networking and permissions in ECS or EKS; choose Fargate as the compute option; deploy and monitor tasks or pods. Example: Run a containerised API without provisioning or patching EC2 worker servers.
+සිංහල: Containers run කිරීමට servers/EC2 instances ඔබම කළමනාකරණය නොකරන serverless compute option එකකි.
+MEMORY TRICK: Fargate = run containers without managing servers."
+"","AWS Lambda.
+USE: Write a supported function; package and deploy it; configure an event source or invoke it through an API; assign an execution role; set memory, timeout and other settings; monitor logs and metrics. Example: Run a function when a file is uploaded to S3 or when an API request arrives.
+සිංහල: Server manage නොකර event එකක් සිදුවූ විට code එක ක්‍රියාත්මක කරන serverless compute සේවාවකි.
+MEMORY TRICK: Lambda = run code when an event triggers it."
+"","AWS Backup.
+USE: Create a backup vault; define a backup plan with schedule, retention and lifecycle; assign resources; monitor backup jobs and periodically test restores. Example: Back up databases and volumes daily and retain recovery points according to policy.
+සිංහල: AWS resources සඳහා backups එකම ස්ථානයකින් schedule, retain සහ manage කිරීමට භාවිතා කරයි.
+MEMORY TRICK: AWS Backup = central backup plans and recovery points."
+"","Amazon Elastic Block Store (Amazon EBS).
+USE: Choose a volume type and size; create it in the same Availability Zone as the EC2 instance; attach and format/mount it; store application or database files; snapshot it for backup. Example: Attach a data volume to an EC2 database server.
+සිංහල: EC2 instance එකකට attach කරන persistent disk එකකි. Volume එකක් සාදා attach කර format/mount කර files හෝ database data ගබඩා කරයි.
+MEMORY TRICK: EBS = block disk attached to EC2."
+"","Amazon Elastic File System (Amazon EFS).
+USE: Create an EFS file system; configure mount targets and security groups in the VPC; install the NFS client; mount it from EC2 or supported compute; manage directories and permissions. Example: Several EC2 application servers share the same uploaded files.
+සිංහල: EC2 servers කිහිපයකට එකම shared file system එක භාවිතා කිරීමට ලබාදෙන elastic file storage එකකි.
+MEMORY TRICK: EFS = shared elastic file system."
+"","AWS Elastic Disaster Recovery (AWS DRS).
+USE: Install the replication agent on source servers; configure staging and replication settings; monitor replication health; perform recovery drills; launch recovery instances when needed. Example: Recover an on-premises business application in AWS after a data-centre failure.
+සිංහල: Disaster එකක් සිදුවූ විට servers AWS වෙත ඉක්මනින් recover කිරීමට source data replicate කර සූදානම්ව තබයි.
+MEMORY TRICK: DRS = replicate servers for disaster recovery."
+"","Amazon FSx.
+USE: Choose the file-system type that matches the application; create it in the required network; configure access and performance; mount it from supported clients; manage backups and capacity. Example: Provide Windows applications with shared SMB file storage using FSx for Windows File Server.
+සිංහල: විවිධ workloads සඳහා managed file systems ලබාදෙන service family එකකි. අවශ්‍ය file system type එක තෝරා network එකට සකසා clients වෙත mount කරයි.
+MEMORY TRICK: FSx = managed file systems for specialist workloads."
+"","Amazon Simple Storage Service (Amazon S3).
+USE: Create a bucket in a Region; upload objects; organise them with keys/prefixes; configure permissions, encryption, versioning and lifecycle rules; retrieve objects through the console, SDK or API. Example: Store website images, application logs and backup files.
+සිංහල: Files සහ objects විශාල ප්‍රමාණයක් cloud තුළ ගබඩා කරන object storage සේවාවකි. Bucket එකක් සාදා objects upload කර access සහ lifecycle rules සකසයි.
+MEMORY TRICK: S3 = buckets hold objects/files."
+"","Amazon S3 Glacier storage classes.
+USE: Store objects in S3 using an appropriate Glacier storage class or lifecycle transition; choose retrieval options and retention needs; restore archived objects before reading when required. Example: Archive old compliance records that must be retained for years but are rarely opened.
+සිංහල: දිගු කාලයක් භාවිතා නොකර තබාගන්නා දත්ත අඩු වියදමින් archive කිරීමට S3 storage classes භාවිතා කරයි.
+MEMORY TRICK: S3 = buckets hold objects/files."
+"","AWS Storage Gateway.
+USE: Choose a gateway type; deploy the gateway appliance or supported host; connect it to AWS; configure file, volume or tape workflows; connect on-premises applications and monitor data transfer. Example: Allow an on-premises backup application to use cloud-backed virtual tape storage.
+සිංහල: On-premises applications සහ AWS storage අතර hybrid connection එකක් සපයයි. අවශ්‍ය gateway type එක deploy කර local systems සමඟ configure කරයි.
+MEMORY TRICK: Storage Gateway = bridge on-premises systems to AWS storage."
